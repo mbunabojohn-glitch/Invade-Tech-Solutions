@@ -134,7 +134,7 @@ export default function StudentLogin() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-950 flex relative overflow-hidden">
+    <div className="min-h-screen bg-navy-page flex relative overflow-hidden">
       <div
         className="absolute inset-0 opacity-5 pointer-events-none"
         style={{
@@ -159,12 +159,12 @@ export default function StudentLogin() {
               <p className="text-cyan-400 text-sm">Student Portal</p>
             </div>
           </div>
-          <h1 className="text-4xl font-bold text-white leading-tight mb-4">
+          <h1 className="text-4xl font-bold heading-gradient leading-tight mb-4">
             Learn. Grow.
             <br />
             <span className="text-cyan-400">Succeed.</span>
           </h1>
-          <p className="text-gray-400 text-lg leading-relaxed">
+          <p className="text-[#94A3B8] text-lg leading-relaxed">
             Your personal learning hub for IT training, live webinars, and
             hands-on classroom sessions.
           </p>
@@ -206,23 +206,23 @@ export default function StudentLogin() {
             <div className="w-16 h-16 bg-cyan-500/10 border border-cyan-500/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
               <GraduationCap className="w-8 h-8 text-cyan-400" />
             </div>
-            <h1 className="text-3xl font-bold text-white mb-1">
+            <h1 className="text-3xl font-bold heading-gradient mb-1">
               Student Portal
             </h1>
-            <p className="text-gray-400">Sign in to access your courses</p>
+            <p className="text-[#94A3B8]">Sign in to access your courses</p>
           </div>
 
-          <div className="bg-slate-900/80 backdrop-blur-sm border border-slate-800 rounded-2xl p-8 shadow-2xl">
+          <div className="bg-slate-900/80 backdrop-blur-sm card-glow rounded-2xl p-8">
             <div className="hidden lg:block mb-6">
-              <h2 className="text-2xl font-bold text-white">Welcome back</h2>
-              <p className="text-gray-400 text-sm mt-1">
+              <h2 className="text-2xl font-bold heading-gradient">Welcome back</h2>
+              <p className="text-[#94A3B8] text-sm mt-1">
                 Sign in to your student account
               </p>
             </div>
 
             <form onSubmit={handleSubmit} noValidate className="space-y-5">
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-1.5">
+                <label className="block text-sm font-medium text-[#94A3B8] mb-1.5">
                   Email Address <span className="text-cyan-400">*</span>
                 </label>
                 <div className="relative">
@@ -248,7 +248,7 @@ export default function StudentLogin() {
 
               <div>
                 <div className="flex items-center justify-between mb-1.5">
-                  <label className="block text-sm font-medium text-gray-300">
+                  <label className="block text-sm font-medium text-[#94A3B8]">
                     Password <span className="text-cyan-400">*</span>
                   </label>
                   <Link

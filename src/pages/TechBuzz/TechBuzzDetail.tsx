@@ -59,13 +59,13 @@ const TechBuzzDetail = () => {
 
   if (isError) {
     return (
-      <div className="min-h-screen bg-gray-950 pt-32">
+      <div className="min-h-screen bg-navy-page pt-32">
         <div className="max-w-3xl mx-auto px-4 text-center">
           <div className="inline-flex items-center justify-center p-4 bg-red-500/10 border border-red-500/20 rounded-full text-red-500 mb-6">
             <AlertCircle className="w-6 h-6 mr-2" />
             <span className="font-medium">Failed to load article</span>
           </div>
-          <p className="text-gray-400 mb-8">{(error as any)?.message || "An unexpected error occurred."}</p>
+          <p className="text-[#94A3B8] mb-8">{(error as any)?.message || "An unexpected error occurred."}</p>
           <button
             onClick={() => navigate("/tech-buzz")}
             className="inline-flex items-center text-cyan-500 font-semibold hover:text-cyan-400"
@@ -80,16 +80,16 @@ const TechBuzzDetail = () => {
 
   if (isLoading) {
     return (
-      <div className="min-h-screen bg-gray-950 pt-32">
+      <div className="min-h-screen bg-navy-page pt-32">
         <div className="max-w-4xl mx-auto px-4 animate-pulse">
-          <div className="h-4 bg-gray-900 rounded w-24 mb-6" />
-          <div className="h-[50vh] bg-gray-900 rounded-3xl mb-12" />
+          <div className="h-4 bg-[#0B1224] rounded w-24 mb-6" />
+          <div className="h-[50vh] bg-[#0B1224] rounded-3xl mb-12" />
           <div className="max-w-2xl mx-auto">
-            <div className="h-12 bg-gray-900 rounded w-full mb-8" />
+            <div className="h-12 bg-[#0B1224] rounded w-full mb-8" />
             <div className="space-y-4">
-              <div className="h-4 bg-gray-900 rounded w-full" />
-              <div className="h-4 bg-gray-900 rounded w-full" />
-              <div className="h-4 bg-gray-900 rounded w-2/3" />
+              <div className="h-4 bg-[#0B1224] rounded w-full" />
+              <div className="h-4 bg-[#0B1224] rounded w-full" />
+              <div className="h-4 bg-[#0B1224] rounded w-2/3" />
             </div>
           </div>
         </div>
@@ -100,13 +100,13 @@ const TechBuzzDetail = () => {
   if (!article) return null;
 
   return (
-    <div className="min-h-screen bg-gray-950 text-gray-100 pb-20 overflow-x-hidden">
+    <div className="min-h-screen bg-navy-page text-gray-100 pb-20 overflow-x-hidden">
       {/* Top Navigation */}
-      <div className="fixed top-0 left-0 right-0 z-50 bg-gray-950/80 backdrop-blur-lg border-b border-white/5">
+      <div className="fixed top-0 left-0 right-0 z-50 bg-[#030712]/80 backdrop-blur-lg border-b border-[#22d3ee]/15">
         <div className="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
           <button
             onClick={() => navigate("/tech-buzz")}
-            className="inline-flex items-center text-gray-400 hover:text-white transition-colors group font-bold text-sm uppercase tracking-widest"
+            className="inline-flex items-center text-[#94A3B8] hover:text-white transition-colors group font-bold text-sm uppercase tracking-widest"
           >
             <ArrowLeft className="w-5 h-5 mr-2 transition-transform group-hover:-translate-x-2" />
             Back to Tech Buzz
@@ -114,7 +114,7 @@ const TechBuzzDetail = () => {
           <div className="hidden md:block text-xs font-black text-cyan-500 uppercase tracking-[0.3em]">
             Article View
           </div>
-          <button className="p-2 text-gray-400 hover:text-cyan-500 transition-colors">
+          <button className="p-2 text-[#94A3B8] hover:text-cyan-500 transition-colors">
             <Share2 className="w-5 h-5" />
           </button>
         </div>
@@ -136,17 +136,17 @@ const TechBuzzDetail = () => {
                 <Newspaper className="w-32 h-32 text-white/10" />
               </div>
             )}
-            <div className="absolute inset-0 bg-gradient-to-t from-gray-950 via-transparent to-transparent opacity-60" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#030712] via-transparent to-transparent opacity-60" />
           </div>
         </div>
       </section>
 
       {/* Article Content */}
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 md:-mt-20 relative z-10 min-h-[500px]">
-        <article className="bg-gray-900 border border-white/10 rounded-2xl md:rounded-[2.5rem] p-6 md:p-16 shadow-2xl block">
+        <article className="bg-[#0B1224] card-glow rounded-2xl md:rounded-[2.5rem] p-6 md:p-16 block">
           {/* Metadata */}
-          <div className="flex flex-wrap items-center gap-4 md:gap-6 mb-6 md:mb-10 pb-6 md:pb-10 border-b border-white/5">
-            <div className="flex items-center text-gray-400 text-xs md:text-sm font-bold uppercase tracking-wider">
+          <div className="flex flex-wrap items-center gap-4 md:gap-6 mb-6 md:mb-10 pb-6 md:pb-10 border-b border-[#22d3ee]/15">
+            <div className="flex items-center text-[#94A3B8] text-xs md:text-sm font-bold uppercase tracking-wider">
               <Calendar className="w-3.5 md:w-4 h-3.5 md:h-4 mr-2 text-cyan-500" />
               {new Date(article.publishedAt).toLocaleDateString("en-US", {
                 month: "long",
@@ -154,14 +154,14 @@ const TechBuzzDetail = () => {
                 year: "numeric",
               })}
             </div>
-            <div className="flex items-center text-gray-400 text-xs md:text-sm font-bold uppercase tracking-wider">
+            <div className="flex items-center text-[#94A3B8] text-xs md:text-sm font-bold uppercase tracking-wider">
               <Clock className="w-3.5 md:w-4 h-3.5 md:h-4 mr-2 text-cyan-500" />
               5 min read
             </div>
           </div>
 
           {/* Title */}
-          <h1 className="text-3xl md:text-6xl font-black text-white leading-tight md:leading-[1.1] mb-8 md:mb-12 tracking-tight">
+          <h1 className="text-3xl md:text-6xl font-black heading-gradient leading-tight md:leading-[1.1] mb-8 md:mb-12 tracking-tight">
             {cleanArticleText(article.title)}
           </h1>
 
@@ -173,7 +173,7 @@ const TechBuzzDetail = () => {
               .map((paragraph, index) => (
                 <p
                   key={index}
-                  className="text-gray-300 text-lg leading-relaxed mb-4"
+                  className="text-[#94A3B8] text-lg leading-relaxed mb-4"
                 >
                   {paragraph}
                 </p>

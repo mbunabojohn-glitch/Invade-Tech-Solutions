@@ -23,20 +23,20 @@ const CookiePolicy = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gray-950">
+    <div className="min-h-screen bg-navy-page">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-gray-900 via-gray-950 to-black py-20">
+      <section className="relative bg-gradient-to-br from-[#0B1224] via-[#030712] to-[#030712] py-20 md:py-24">
         <div className="max-w-7xl mx-auto px-6">
           <div className="scroll-animate fade-in text-center">
             <Cookie className="w-16 h-16 text-cyan-500 mx-auto mb-6" />
-            <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
+            <h1 className="text-5xl md:text-6xl font-bold heading-gradient mb-6">
               Cookie <span className="text-cyan-500">Policy</span>
             </h1>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-4">
+            <p className="text-xl text-[#94A3B8] max-w-3xl mx-auto mb-4">
               Learn how we use cookies and similar technologies to enhance your
               experience.
             </p>
-            <p className="text-sm text-gray-400">
+            <p className="text-sm text-[#94A3B8]">
               Last Updated:{" "}
               {new Date().toLocaleDateString("en-US", {
                 month: "long",
@@ -49,21 +49,21 @@ const CookiePolicy = () => {
       </section>
 
       {/* Main Content */}
-      <section className="py-16 bg-gray-950">
+      <section className="py-16 md:py-20 bg-navy-section">
         <div className="max-w-4xl mx-auto px-6">
           {/* Introduction */}
           <div className="scroll-animate fade-in mb-12">
-            <div className="bg-gray-900 rounded-lg p-8 border border-gray-800">
-              <h2 className="text-2xl font-bold text-white mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-8 card-glow">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">
                 What Are Cookies?
               </h2>
-              <p className="text-gray-300 leading-relaxed mb-4">
+              <p className="text-[#94A3B8] leading-relaxed mb-4">
                 Cookies are small text files that are placed on your device when
                 you visit our website. They help us provide you with a better
                 experience by remembering your preferences, understanding how
                 you use our site, and improving our services.
               </p>
-              <p className="text-gray-300 leading-relaxed">
+              <p className="text-[#94A3B8] leading-relaxed">
                 This Cookie Policy explains what cookies are, how we use them,
                 and how you can manage your cookie preferences.
               </p>
@@ -74,30 +74,30 @@ const CookiePolicy = () => {
           <div className="scroll-animate fade-in mb-12">
             <div className="flex items-center mb-6">
               <Settings className="w-8 h-8 text-cyan-500 mr-3" />
-              <h2 className="text-3xl font-bold text-white">
+              <h2 className="text-3xl font-bold heading-gradient">
                 Types of Cookies We Use
               </h2>
             </div>
 
             <div className="space-y-6">
               {/* Essential Cookies */}
-              <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
+              <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
                 <div className="flex items-start mb-3">
                   <Shield className="w-6 h-6 text-cyan-500 mr-3 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-xl font-semibold text-cyan-500 mb-2">
                       Essential Cookies
                     </h3>
-                    <p className="text-gray-300 mb-3">
+                    <p className="text-[#94A3B8] mb-3">
                       These cookies are necessary for the website to function
                       properly. They enable core functionality such as security,
                       network management, and accessibility.
                     </p>
-                    <div className="bg-gray-950 rounded p-4 border border-gray-700">
-                      <p className="text-sm text-gray-400 mb-2">
+                    <div className="bg-[#030712] rounded p-4 card-glow">
+                      <p className="text-sm text-[#94A3B8] mb-2">
                         <strong className="text-white">Examples:</strong>
                       </p>
-                      <ul className="space-y-1 text-sm text-gray-300">
+                      <ul className="space-y-1 text-sm text-[#94A3B8]">
                         <li className="flex items-start">
                           <span className="text-cyan-500 mr-2">•</span>
                           <span>Authentication cookies for logged-in users</span>
@@ -111,7 +111,7 @@ const CookiePolicy = () => {
                           <span>Session cookies for functionality</span>
                         </li>
                       </ul>
-                      <p className="text-xs text-gray-400 mt-3">
+                      <p className="text-xs text-[#94A3B8] mt-3">
                         <strong>Note:</strong> These cookies cannot be disabled
                         as they are essential for the website to work.
                       </p>
@@ -121,23 +121,23 @@ const CookiePolicy = () => {
               </div>
 
               {/* Analytics Cookies */}
-              <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
+              <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
                 <div className="flex items-start mb-3">
                   <BarChart className="w-6 h-6 text-cyan-500 mr-3 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-xl font-semibold text-cyan-500 mb-2">
                       Analytics and Performance Cookies
                     </h3>
-                    <p className="text-gray-300 mb-3">
+                    <p className="text-[#94A3B8] mb-3">
                       These cookies help us understand how visitors interact
                       with our website by collecting and reporting information
                       anonymously. This helps us improve our services.
                     </p>
-                    <div className="bg-gray-950 rounded p-4 border border-gray-700">
-                      <p className="text-sm text-gray-400 mb-2">
+                    <div className="bg-[#030712] rounded p-4 card-glow">
+                      <p className="text-sm text-[#94A3B8] mb-2">
                         <strong className="text-white">Examples:</strong>
                       </p>
-                      <ul className="space-y-1 text-sm text-gray-300">
+                      <ul className="space-y-1 text-sm text-[#94A3B8]">
                         <li className="flex items-start">
                           <span className="text-cyan-500 mr-2">•</span>
                           <span>Google Analytics for website traffic analysis</span>
@@ -157,22 +157,22 @@ const CookiePolicy = () => {
               </div>
 
               {/* Functionality Cookies */}
-              <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
+              <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
                 <div className="flex items-start mb-3">
                   <Eye className="w-6 h-6 text-cyan-500 mr-3 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-xl font-semibold text-cyan-500 mb-2">
                       Functionality Cookies
                     </h3>
-                    <p className="text-gray-300 mb-3">
+                    <p className="text-[#94A3B8] mb-3">
                       These cookies allow the website to remember choices you
                       make and provide enhanced, personalized features.
                     </p>
-                    <div className="bg-gray-950 rounded p-4 border border-gray-700">
-                      <p className="text-sm text-gray-400 mb-2">
+                    <div className="bg-[#030712] rounded p-4 card-glow">
+                      <p className="text-sm text-[#94A3B8] mb-2">
                         <strong className="text-white">Examples:</strong>
                       </p>
-                      <ul className="space-y-1 text-sm text-gray-300">
+                      <ul className="space-y-1 text-sm text-[#94A3B8]">
                         <li className="flex items-start">
                           <span className="text-cyan-500 mr-2">•</span>
                           <span>Language preferences and regional settings</span>
@@ -192,23 +192,23 @@ const CookiePolicy = () => {
               </div>
 
               {/* Targeting Cookies */}
-              <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
+              <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
                 <div className="flex items-start mb-3">
                   <Settings className="w-6 h-6 text-cyan-500 mr-3 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-xl font-semibold text-cyan-500 mb-2">
                       Targeting and Advertising Cookies
                     </h3>
-                    <p className="text-gray-300 mb-3">
+                    <p className="text-[#94A3B8] mb-3">
                       These cookies may be set through our site by our
                       advertising partners to build a profile of your interests
                       and show you relevant content.
                     </p>
-                    <div className="bg-gray-950 rounded p-4 border border-gray-700">
-                      <p className="text-sm text-gray-400 mb-2">
+                    <div className="bg-[#030712] rounded p-4 card-glow">
+                      <p className="text-sm text-[#94A3B8] mb-2">
                         <strong className="text-white">Examples:</strong>
                       </p>
-                      <ul className="space-y-1 text-sm text-gray-300">
+                      <ul className="space-y-1 text-sm text-[#94A3B8]">
                         <li className="flex items-start">
                           <span className="text-cyan-500 mr-2">•</span>
                           <span>Social media integration (Facebook, LinkedIn, Twitter)</span>
@@ -231,20 +231,20 @@ const CookiePolicy = () => {
 
           {/* Third-Party Cookies */}
           <div className="scroll-animate fade-in mb-12">
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <h2 className="text-2xl font-bold text-white mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">
                 Third-Party Cookies
               </h2>
-              <p className="text-gray-300 leading-relaxed mb-4">
+              <p className="text-[#94A3B8] leading-relaxed mb-4">
                 In addition to our own cookies, we may also use various
                 third-party cookies to report usage statistics, deliver
                 advertisements, and provide enhanced functionality.
               </p>
-              <div className="bg-gray-950 rounded p-4 border border-gray-700">
-                <p className="text-sm text-gray-400 mb-3">
+              <div className="bg-[#030712] rounded p-4 card-glow">
+                <p className="text-sm text-[#94A3B8] mb-3">
                   <strong className="text-white">Third-party services we use:</strong>
                 </p>
-                <ul className="space-y-2 text-sm text-gray-300">
+                <ul className="space-y-2 text-sm text-[#94A3B8]">
                   <li className="flex items-start">
                     <span className="text-cyan-500 mr-2">•</span>
                     <span>
@@ -273,8 +273,8 @@ const CookiePolicy = () => {
 
           {/* Cookie Duration */}
           <div className="scroll-animate fade-in mb-12">
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <h2 className="text-2xl font-bold text-white mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">
                 How Long Do Cookies Last?
               </h2>
               <div className="space-y-4">
@@ -282,7 +282,7 @@ const CookiePolicy = () => {
                   <h3 className="text-lg font-semibold text-cyan-500 mb-2">
                     Session Cookies
                   </h3>
-                  <p className="text-gray-300">
+                  <p className="text-[#94A3B8]">
                     Temporary cookies that are deleted when you close your
                     browser. They help maintain your session while you browse
                     our website.
@@ -292,7 +292,7 @@ const CookiePolicy = () => {
                   <h3 className="text-lg font-semibold text-cyan-500 mb-2">
                     Persistent Cookies
                   </h3>
-                  <p className="text-gray-300">
+                  <p className="text-[#94A3B8]">
                     Cookies that remain on your device for a set period or until
                     you delete them. They remember your preferences for future
                     visits.
@@ -306,21 +306,21 @@ const CookiePolicy = () => {
           <div className="scroll-animate fade-in mb-12">
             <div className="flex items-center mb-6">
               <X className="w-8 h-8 text-cyan-500 mr-3" />
-              <h2 className="text-3xl font-bold text-white">
+              <h2 className="text-3xl font-bold heading-gradient">
                 How to Manage Cookies
               </h2>
             </div>
 
             <div className="space-y-6">
-              <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
+              <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
                 <h3 className="text-xl font-semibold text-white mb-4">
                   Browser Settings
                 </h3>
-                <p className="text-gray-300 mb-4">
+                <p className="text-[#94A3B8] mb-4">
                   Most web browsers allow you to control cookies through their
                   settings. You can set your browser to:
                 </p>
-                <ul className="space-y-2 text-gray-300 mb-4">
+                <ul className="space-y-2 text-[#94A3B8] mb-4">
                   <li className="flex items-start">
                     <span className="text-cyan-500 mr-2">•</span>
                     <span>Block all cookies</span>
@@ -338,46 +338,46 @@ const CookiePolicy = () => {
                     <span>Notify you when a cookie is being set</span>
                   </li>
                 </ul>
-                <p className="text-gray-400 text-sm">
+                <p className="text-[#94A3B8] text-sm">
                   <strong>Note:</strong> Disabling cookies may affect the
                   functionality of our website and prevent you from accessing
                   certain features.
                 </p>
               </div>
 
-              <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
+              <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
                 <h3 className="text-xl font-semibold text-white mb-4">
                   Browser-Specific Instructions
                 </h3>
                 <div className="space-y-3">
-                  <div className="bg-gray-950 rounded p-4 border border-gray-700">
+                  <div className="bg-[#030712] rounded p-4 card-glow">
                     <p className="text-cyan-400 font-semibold mb-2">
                       Google Chrome
                     </p>
-                    <p className="text-sm text-gray-300">
+                    <p className="text-sm text-[#94A3B8]">
                       Settings → Privacy and security → Cookies and other site
                       data
                     </p>
                   </div>
-                  <div className="bg-gray-950 rounded p-4 border border-gray-700">
+                  <div className="bg-[#030712] rounded p-4 card-glow">
                     <p className="text-cyan-400 font-semibold mb-2">
                       Mozilla Firefox
                     </p>
-                    <p className="text-sm text-gray-300">
+                    <p className="text-sm text-[#94A3B8]">
                       Options → Privacy & Security → Cookies and Site Data
                     </p>
                   </div>
-                  <div className="bg-gray-950 rounded p-4 border border-gray-700">
+                  <div className="bg-[#030712] rounded p-4 card-glow">
                     <p className="text-cyan-400 font-semibold mb-2">Safari</p>
-                    <p className="text-sm text-gray-300">
+                    <p className="text-sm text-[#94A3B8]">
                       Preferences → Privacy → Cookies and website data
                     </p>
                   </div>
-                  <div className="bg-gray-950 rounded p-4 border border-gray-700">
+                  <div className="bg-[#030712] rounded p-4 card-glow">
                     <p className="text-cyan-400 font-semibold mb-2">
                       Microsoft Edge
                     </p>
-                    <p className="text-sm text-gray-300">
+                    <p className="text-sm text-[#94A3B8]">
                       Settings → Cookies and site permissions → Manage and
                       delete cookies
                     </p>
@@ -385,14 +385,14 @@ const CookiePolicy = () => {
                 </div>
               </div>
 
-              <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
+              <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
                 <h3 className="text-xl font-semibold text-white mb-4">
                   Opt-Out Tools
                 </h3>
-                <p className="text-gray-300 mb-3">
+                <p className="text-[#94A3B8] mb-3">
                   You can also opt out of specific tracking:
                 </p>
-                <ul className="space-y-2 text-gray-300">
+                <ul className="space-y-2 text-[#94A3B8]">
                   <li className="flex items-start">
                     <span className="text-cyan-500 mr-2">•</span>
                     <span>
@@ -439,11 +439,11 @@ const CookiePolicy = () => {
 
           {/* Do Not Track */}
           <div className="scroll-animate fade-in mb-12">
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <h2 className="text-2xl font-bold text-white mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">
                 Do Not Track Signals
               </h2>
-              <p className="text-gray-300 leading-relaxed">
+              <p className="text-[#94A3B8] leading-relaxed">
                 Some browsers include a "Do Not Track" (DNT) feature that
                 signals to websites that you do not want to be tracked.
                 Currently, there is no uniform standard for how DNT signals
@@ -456,11 +456,11 @@ const CookiePolicy = () => {
 
           {/* Updates */}
           <div className="scroll-animate fade-in mb-12">
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <h2 className="text-2xl font-bold text-white mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">
                 Updates to This Policy
               </h2>
-              <p className="text-gray-300 leading-relaxed">
+              <p className="text-[#94A3B8] leading-relaxed">
                 We may update this Cookie Policy from time to time to reflect
                 changes in our practices or for other operational, legal, or
                 regulatory reasons. Please revisit this page regularly to stay
@@ -472,14 +472,14 @@ const CookiePolicy = () => {
           {/* Contact Information */}
           <div className="scroll-animate fade-in">
             <div className="bg-gradient-to-r from-cyan-500/10 to-blue-500/10 rounded-lg p-8 border border-cyan-500/20">
-              <h2 className="text-2xl font-bold text-white mb-4">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">
                 Questions About Cookies?
               </h2>
-              <p className="text-gray-300 mb-4">
+              <p className="text-[#94A3B8] mb-4">
                 If you have any questions about our use of cookies, please
                 contact us:
               </p>
-              <div className="space-y-2 text-gray-300">
+              <div className="space-y-2 text-[#94A3B8]">
                 <p>
                   <strong className="text-white">Invade Tech Solutions</strong>
                 </p>

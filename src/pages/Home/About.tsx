@@ -70,7 +70,7 @@ const About = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gray-900">
+    <div className="min-h-screen bg-navy-page">
       {/* Hero Section with Background Image */}
       <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
         {/* Background Image */}
@@ -80,13 +80,13 @@ const About = () => {
             alt="Technology Background"
             className="w-full h-full object-cover opacity-40"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-gray-900/80 via-gray-900/70 to-gray-900"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-[#030712]/80 via-[#0B1224]/70 to-[#030712]"></div>
         </div>
 
         {/* Hero Content */}
         <div className="relative z-10 text-center px-4">
           <h1
-            className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-4"
+            className="text-5xl md:text-6xl lg:text-7xl font-bold heading-gradient mb-4"
             style={{ animation: "fade-in-up 0.6s ease-out" }}
           >
             About Us
@@ -95,7 +95,7 @@ const About = () => {
       </section>
 
       {/* Company Overview Section */}
-      <section className="py-20 bg-gray-900">
+      <section className="py-20 md:py-24 bg-navy-section-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             {/* Left: Text Content */}
@@ -104,11 +104,11 @@ const About = () => {
                 <span className="text-cyan-500 text-sm font-semibold tracking-widest uppercase">
                   ABOUT
                 </span>
-                <h2 className="text-4xl md:text-5xl font-bold text-white mt-2">
+                <h2 className="text-4xl md:text-5xl font-bold heading-gradient mt-2">
                   Company <span className="text-cyan-500">Overview</span>
                 </h2>
               </div>
-              <div className="space-y-4 text-gray-300 text-lg leading-relaxed">
+              <div className="space-y-4 text-[#94A3B8] text-lg leading-relaxed">
                 <p>
                   We are an IT Services and Consulting Company dedicated to
                   helping businesses leverage technology to grow and operate
@@ -125,7 +125,7 @@ const About = () => {
 
             {/* Right: Image */}
             <div className="relative scroll-animate slide-left">
-              <div className="rounded-lg overflow-hidden shadow-2xl border border-gray-800">
+              <div className="rounded-lg overflow-hidden card-glow">
                 <img
                   src={resolveServiceImage('about/technician-working.jpg', 'about-tech', 'other')}
                   alt="IT Support Professional"
@@ -138,17 +138,17 @@ const About = () => {
       </section>
 
       {/* Our Values Section */}
-      <section className="py-20 bg-gray-950">
+      <section className="py-20 md:py-24 bg-navy-section">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             {/* Left: Values Content */}
             <div className="scroll-animate slide-right">
               <div className="mb-8">
-                <h2 className="text-4xl md:text-5xl font-bold text-white">
+                <h2 className="text-4xl md:text-5xl font-bold heading-gradient">
                   Our <span className="text-cyan-500">Values</span>
                 </h2>
               </div>
-              <p className="text-gray-300 text-lg mb-8">
+              <p className="text-[#94A3B8] text-lg mb-8">
                 Excellence, Commitment and Dependability are the very core of
                 Invade Tech Solutions and a key element of our vision and way of
                 doing business.
@@ -160,7 +160,7 @@ const About = () => {
                     <h3 className="text-xl font-bold text-white mb-2">
                       {value.title}:
                     </h3>
-                    <p className="text-gray-400 leading-relaxed">
+                    <p className="text-[#94A3B8] leading-relaxed">
                       {value.description}
                     </p>
                   </div>
@@ -170,7 +170,7 @@ const About = () => {
 
             {/* Right: Image */}
             <div className="relative lg:mt-12 scroll-animate slide-left">
-              <div className="rounded-lg overflow-hidden shadow-2xl border border-gray-800">
+              <div className="rounded-lg overflow-hidden card-glow">
                 <img
                   src={resolveServiceImage('about/server-room.jpg', 'about-server', 'other')}
                   alt="Network Infrastructure"
@@ -183,12 +183,12 @@ const About = () => {
       </section>
 
       {/* What We Bring To The Table Section */}
-      <section className="py-20 bg-gray-900">
+      <section className="py-20 md:py-24 bg-navy-section-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             {/* Left: Image */}
             <div className="relative order-2 lg:order-1 scroll-animate slide-right">
-              <div className="rounded-lg overflow-hidden shadow-2xl border border-gray-800">
+              <div className="rounded-lg overflow-hidden card-glow">
                 <img
                   src={resolveServiceImage('cybersecurity.jpg', 'about-cyber', 'other')}
                   alt="IT Professional"
@@ -200,13 +200,13 @@ const About = () => {
             {/* Right: Text Content */}
             <div className="order-1 lg:order-2 scroll-animate slide-left">
               <div className="mb-8">
-                <h2 className="text-4xl md:text-5xl font-bold text-white">
+                <h2 className="text-4xl md:text-5xl font-bold heading-gradient">
                   What We{" "}
                   <span className="text-cyan-500">Bring To The Table</span>
                 </h2>
               </div>
 
-              <p className="text-gray-300 text-lg mb-8 leading-relaxed">
+              <p className="text-[#94A3B8] text-lg mb-8 leading-relaxed">
                 The wealth of experience brought by the network of each member
                 of our management team coupled with a relentless effort to solve
                 existing challenges says we are more than capable to take on
@@ -216,7 +216,7 @@ const About = () => {
                 solutions to meet your business needs.
               </p>
 
-              <p className="text-gray-300 text-lg mb-8 leading-relaxed">
+              <p className="text-[#94A3B8] text-lg mb-8 leading-relaxed">
                 With a business practice that constitutes 70% service and
                 after-sales support and 30% product, we help businesses succeed
                 using our{" "}
@@ -234,7 +234,7 @@ const About = () => {
                       <span className="text-white font-semibold text-lg">
                         {item.title}
                       </span>
-                      <span className="text-gray-400">
+                      <span className="text-[#94A3B8]">
                         {" "}
                         – {item.description}
                       </span>
@@ -243,7 +243,7 @@ const About = () => {
                 ))}
               </div>
 
-              <p className="text-gray-300 text-lg mt-8 leading-relaxed">
+              <p className="text-[#94A3B8] text-lg mt-8 leading-relaxed">
                 These have led to the growth of our clientele base hereby
                 exceeding the offerings of our competitors and the expectation
                 of our clients while adhering strictly to our client's
@@ -258,18 +258,18 @@ const About = () => {
       </section>
 
       {/* Mission & Vision Section */}
-      <section className="py-20 bg-gray-950">
+      <section className="py-20 md:py-24 bg-navy-section">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Mission */}
-            <div className="bg-gray-900 border border-gray-800 rounded-lg p-8 hover:border-cyan-500 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/20 scroll-animate fade-in">
+            <div className="bg-[#0B1224] rounded-lg p-8 card-glow scroll-animate fade-in">
               <div className="w-16 h-16 bg-cyan-500/10 rounded-lg flex items-center justify-center mb-6">
                 <Target className="w-8 h-8 text-cyan-500" />
               </div>
               <h3 className="text-3xl font-bold text-white mb-4">
                 Our Mission
               </h3>
-              <p className="text-gray-300 text-lg leading-relaxed">
+              <p className="text-[#94A3B8] text-lg leading-relaxed">
                 To deliver world-class IT solutions that empower businesses to
                 achieve their goals, enhance productivity, and maintain a
                 competitive edge in the digital landscape.
@@ -277,12 +277,12 @@ const About = () => {
             </div>
 
             {/* Vision */}
-            <div className="bg-gray-900 border border-gray-800 rounded-lg p-8 hover:border-cyan-500 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/20 scroll-animate fade-in">
+            <div className="bg-[#0B1224] rounded-lg p-8 card-glow scroll-animate fade-in">
               <div className="w-16 h-16 bg-cyan-500/10 rounded-lg flex items-center justify-center mb-6">
                 <Zap className="w-8 h-8 text-cyan-500" />
               </div>
               <h3 className="text-3xl font-bold text-white mb-4">Our Vision</h3>
-              <p className="text-gray-300 text-lg leading-relaxed">
+              <p className="text-[#94A3B8] text-lg leading-relaxed">
                 To be the most trusted IT partner in Nigeria and beyond,
                 recognized for our innovation, expertise, and unwavering
                 commitment to client success.
@@ -293,12 +293,12 @@ const About = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-b from-gray-900 to-gray-950">
+      <section className="py-20 md:py-24 bg-gradient-to-b from-[#0B1224] to-[#030712]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center scroll-animate scale-in">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+          <h2 className="text-4xl md:text-5xl font-bold heading-gradient mb-6">
             Ready to Transform Your IT Infrastructure?
           </h2>
-          <p className="text-xl text-gray-300 mb-8">
+          <p className="text-xl text-[#94A3B8] mb-8">
             Let's discuss how we can help your business thrive with cutting-edge
             technology solutions.
           </p>

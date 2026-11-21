@@ -119,14 +119,14 @@ const CourseDetail = () => {
 
   if (isLoading) {
     return (
-      <div className="min-h-screen bg-gray-950 pt-32">
+      <div className="min-h-screen bg-navy-page pt-32">
         <div className="max-w-4xl mx-auto px-4 animate-pulse">
-          <div className="h-4 bg-gray-900 rounded w-24 mb-6" />
-          <div className="h-12 bg-gray-900 rounded w-2/3 mb-8" />
+          <div className="h-4 bg-[#0B1224] rounded w-24 mb-6" />
+          <div className="h-12 bg-[#0B1224] rounded w-2/3 mb-8" />
           <div className="space-y-4">
-            <div className="h-4 bg-gray-900 rounded w-full" />
-            <div className="h-4 bg-gray-900 rounded w-full" />
-            <div className="h-4 bg-gray-900 rounded w-1/2" />
+            <div className="h-4 bg-[#0B1224] rounded w-full" />
+            <div className="h-4 bg-[#0B1224] rounded w-full" />
+            <div className="h-4 bg-[#0B1224] rounded w-1/2" />
           </div>
         </div>
       </div>
@@ -135,7 +135,7 @@ const CourseDetail = () => {
 
   if (isError || !course) {
     return (
-      <div className="min-h-screen bg-gray-950 pt-32">
+      <div className="min-h-screen bg-navy-page pt-32">
         <div className="max-w-3xl mx-auto px-4 text-center">
           <p className="text-2xl font-semibold text-white mb-8">
             This course could not be found.
@@ -160,13 +160,13 @@ const CourseDetail = () => {
   const curriculum = [...(course.curriculum || []), ...FINAL_MODULES];
 
   return (
-    <div className="min-h-screen bg-gray-950 text-gray-100 pb-20 overflow-x-hidden">
+    <div className="min-h-screen bg-navy-page text-gray-100 pb-20 overflow-x-hidden">
       {/* Hero */}
-      <section className="relative pt-32 pb-16 bg-gradient-to-br from-gray-900 via-slate-900 to-cyan-950 animate-gradient-slow">
+      <section className="relative pt-32 pb-16 bg-gradient-to-br from-[#030712] via-[#0B1224] to-cyan-950 animate-gradient-slow">
         <div className="max-w-4xl mx-auto px-6">
           <Link
             to="/courses"
-            className="inline-flex items-center text-gray-400 hover:text-cyan-400 transition-colors mb-8 text-sm font-semibold"
+            className="inline-flex items-center text-[#94A3B8] hover:text-cyan-400 transition-colors mb-8 text-sm font-semibold"
           >
             <ArrowLeft className="w-4 h-4 mr-2" />
             Back to Courses
@@ -179,11 +179,11 @@ const CourseDetail = () => {
             </span>
           )}
 
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight scroll-animate fade-in">
+          <h1 className="text-4xl md:text-5xl font-bold heading-gradient mb-6 leading-tight scroll-animate fade-in">
             {course.title}
           </h1>
 
-          <p className="text-lg text-gray-300 leading-relaxed scroll-animate fade-in">
+          <p className="text-lg text-[#94A3B8] leading-relaxed scroll-animate fade-in">
             {capitalise(course.summary)}
           </p>
         </div>
@@ -191,7 +191,7 @@ const CourseDetail = () => {
 
       <main className="max-w-4xl mx-auto px-6 -mt-8 relative z-10">
         {/* Tuition */}
-        <div className="rounded-2xl border border-gray-800 bg-gray-900 p-6 mb-10 scroll-animate fade-in">
+        <div className="rounded-2xl card-glow bg-[#0B1224] p-6 mb-10 scroll-animate fade-in">
           <p className="text-sm uppercase tracking-wide text-gray-500 mb-1">
             Tuition
           </p>
@@ -203,14 +203,14 @@ const CourseDetail = () => {
         {/* Highlights */}
         {course.highlights && course.highlights.length > 0 && (
           <section className="mb-12 scroll-animate fade-in">
-            <h2 className="text-2xl font-bold text-white mb-6">
+            <h2 className="text-2xl font-bold heading-gradient mb-6">
               What You'll <span className="text-cyan-500">Gain</span>
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {course.highlights.map((highlight, index) => (
                 <div key={index} className="flex items-start gap-3">
                   <CheckCircle className="w-5 h-5 text-cyan-500 mt-1 flex-shrink-0" />
-                  <span className="text-gray-300">{capitalise(highlight)}</span>
+                  <span className="text-[#94A3B8]">{capitalise(highlight)}</span>
                 </div>
               ))}
             </div>
@@ -219,14 +219,14 @@ const CourseDetail = () => {
 
         {/* Curriculum */}
         <section className="mb-12 scroll-animate fade-in">
-          <h2 className="text-2xl font-bold text-white mb-6">
+          <h2 className="text-2xl font-bold heading-gradient mb-6">
             Course <span className="text-cyan-500">Curriculum</span>
           </h2>
           <div className="space-y-4">
             {curriculum.map((module, index) => (
               <div
                 key={index}
-                className="rounded-2xl border border-gray-800 bg-gray-900 p-6"
+                className="rounded-2xl card-glow bg-[#0B1224] p-6"
               >
                 <h3 className="text-lg font-semibold text-white mb-3">
                   {capitalise(module.title)}
@@ -235,7 +235,7 @@ const CourseDetail = () => {
                   {(module.topics || []).map((topic, tIndex) => (
                     <li
                       key={tIndex}
-                      className="flex items-start gap-3 text-gray-400"
+                      className="flex items-start gap-3 text-[#94A3B8]"
                     >
                       <span className="mt-2 w-1.5 h-1.5 rounded-full bg-cyan-500 flex-shrink-0" />
                       <span>{capitalise(topic)}</span>
@@ -248,34 +248,34 @@ const CourseDetail = () => {
         </section>
 
         {/* Apply Section */}
-        <section className="rounded-2xl border border-cyan-500/20 bg-gray-900 p-8 scroll-animate fade-in">
+        <section className="rounded-2xl card-glow bg-[#0B1224] p-8 scroll-animate fade-in">
           <div className="flex items-center gap-3 mb-4">
             <Sparkles className="w-5 h-5 text-cyan-400" />
-            <h2 className="text-2xl font-bold text-white">Ready to Apply?</h2>
+            <h2 className="text-2xl font-bold heading-gradient">Ready to Apply?</h2>
           </div>
 
           {submitted ? (
-            <div className="flex items-start gap-3 rounded-xl border border-cyan-500/30 bg-cyan-500/5 p-5">
-              <CheckCircle className="w-6 h-6 text-cyan-400 mt-0.5 flex-shrink-0" />
+            <div className="flex items-start gap-3 rounded-xl border border-[#34D399]/30 bg-[#34D399]/5 p-5">
+              <CheckCircle className="w-6 h-6 text-[#34D399] mt-0.5 flex-shrink-0" />
               <div>
                 <p className="text-white font-semibold">
                   Your application has been received.
                 </p>
-                <p className="text-gray-400 text-sm mt-1">
+                <p className="text-[#94A3B8] text-sm mt-1">
                   We will contact you shortly with the next steps.
                 </p>
               </div>
             </div>
           ) : !showForm ? (
             <>
-              <p className="text-gray-400 mb-6">
+              <p className="text-[#94A3B8] mb-6">
                 {isStudentAuthenticated
                   ? "Submit a short application to reserve your place."
                   : "Sign in to your student account to apply for this course."}
               </p>
               <button
                 onClick={handleApplyClick}
-                className="inline-flex items-center gap-2 bg-cyan-500 hover:bg-cyan-600 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300"
+                className="inline-flex items-center gap-2 bg-[#F59E0B] hover:bg-[#d97706] text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300"
               >
                 <span>Apply</span>
                 <ArrowRight className="w-5 h-5" />
@@ -284,13 +284,13 @@ const CourseDetail = () => {
           ) : (
             <form onSubmit={handleSubmit} className="space-y-5">
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-1.5">
+                <label className="block text-sm font-medium text-[#94A3B8] mb-1.5">
                   Preferred Format
                 </label>
                 <select
                   value={preferredFormat}
                   onChange={(e) => setPreferredFormat(e.target.value)}
-                  className="w-full px-4 py-3 rounded-lg border border-gray-800 bg-gray-950 text-white focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-cyan-500/50 transition-all"
+                  className="w-full px-4 py-3 rounded-lg border border-[#22d3ee]/15 bg-[#0B1224] text-white focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-cyan-500/50 transition-all"
                 >
                   {FORMAT_OPTIONS.map((option) => (
                     <option key={option.value} value={option.value}>
@@ -301,7 +301,7 @@ const CourseDetail = () => {
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-1.5">
+                <label className="block text-sm font-medium text-[#94A3B8] mb-1.5">
                   Message <span className="text-gray-500">(optional)</span>
                 </label>
                 <textarea
@@ -309,14 +309,14 @@ const CourseDetail = () => {
                   onChange={(e) => setMessage(e.target.value)}
                   rows={4}
                   placeholder="Tell us anything that helps us prepare for you."
-                  className="w-full px-4 py-3 rounded-lg border border-gray-800 bg-gray-950 text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-cyan-500/50 transition-all resize-none"
+                  className="w-full px-4 py-3 rounded-lg border border-[#22d3ee]/15 bg-[#0B1224] text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-cyan-500/50 transition-all resize-none"
                 />
               </div>
 
               <button
                 type="submit"
                 disabled={applyMutation.isPending}
-                className="inline-flex items-center gap-2 bg-cyan-500 hover:bg-cyan-600 disabled:bg-cyan-500/50 disabled:cursor-not-allowed text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300"
+                className="inline-flex items-center gap-2 bg-[#F59E0B] hover:bg-[#d97706] disabled:bg-[#F59E0B]/50 disabled:cursor-not-allowed text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300"
               >
                 {applyMutation.isPending ? (
                   <>

@@ -18,7 +18,7 @@ const Hero = () => {
         </video>
 
         {/* Dark Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-gray-900/70 via-gray-900/60 to-gray-900/80" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#030712]/70 via-[#0B1224]/60 to-[#030712]/80" />
       </div>
 
       {/* Hero Content */}
@@ -26,13 +26,13 @@ const Hero = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
           <div className="max-w-3xl">
             {/* Main Headline - Animates first */}
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight animate-fade-in-up">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold heading-gradient mb-6 leading-tight animate-fade-in-up">
               Build Stronger, Faster,{" "}
               <span className="text-cyan-400">More Efficient Systems</span>
             </h1>
 
             {/* Description - Animates second */}
-            <p className="text-base sm:text-lg text-gray-300 mb-10 max-w-2xl animate-fade-in-up-delay-1">
+            <p className="text-base sm:text-lg text-[#94A3B8] mb-10 max-w-2xl animate-fade-in-up-delay-1">
               We help businesses grow and operate efficiently through reliable IT
               solutions, expert consulting, and tailored technical support.
             </p>

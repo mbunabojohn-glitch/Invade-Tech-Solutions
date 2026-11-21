@@ -30,19 +30,19 @@ const TermsOfService = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gray-950">
+    <div className="min-h-screen bg-navy-page">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-gray-900 via-gray-950 to-black py-20">
+      <section className="relative bg-gradient-to-br from-[#0B1224] via-[#030712] to-[#030712] py-20 md:py-24">
         <div className="max-w-7xl mx-auto px-6">
           <div className="scroll-animate fade-in text-center">
             <Scale className="w-16 h-16 text-cyan-500 mx-auto mb-6" />
-            <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
+            <h1 className="text-5xl md:text-6xl font-bold heading-gradient mb-6">
               Terms of <span className="text-cyan-500">Service</span>
             </h1>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-4">
+            <p className="text-xl text-[#94A3B8] max-w-3xl mx-auto mb-4">
               Please read these terms carefully before using our services.
             </p>
-            <p className="text-sm text-gray-400">
+            <p className="text-sm text-[#94A3B8]">
               Last Updated:{" "}
               {new Date().toLocaleDateString("en-US", {
                 month: "long",
@@ -55,21 +55,21 @@ const TermsOfService = () => {
       </section>
 
       {/* Main Content */}
-      <section className="py-16 bg-gray-950">
+      <section className="py-16 md:py-20 bg-navy-section">
         <div className="max-w-4xl mx-auto px-6">
           {/* Agreement */}
           <div className="scroll-animate fade-in mb-12">
-            <div className="bg-gray-900 rounded-lg p-8 border border-gray-800">
-              <h2 className="text-2xl font-bold text-white mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-8 card-glow">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">
                 Agreement to Terms
               </h2>
-              <p className="text-gray-300 leading-relaxed mb-4">
+              <p className="text-[#94A3B8] leading-relaxed mb-4">
                 These Terms of Service ("Terms") constitute a legally binding
                 agreement between you and Invade Tech Solutions ("Company,"
                 "we," "us," or "our") concerning your access to and use of our
                 website, services, and products.
               </p>
-              <p className="text-gray-300 leading-relaxed">
+              <p className="text-[#94A3B8] leading-relaxed">
                 By accessing or using our services, you agree to be bound by
                 these Terms. If you do not agree to these Terms, you may not
                 access or use our services.
@@ -81,16 +81,16 @@ const TermsOfService = () => {
           <div className="scroll-animate fade-in mb-12">
             <div className="flex items-center mb-6">
               <FileText className="w-8 h-8 text-cyan-500 mr-3" />
-              <h2 className="text-3xl font-bold text-white">
+              <h2 className="text-3xl font-bold heading-gradient">
                 Services Description
               </h2>
             </div>
 
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <p className="text-gray-300 mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
+              <p className="text-[#94A3B8] mb-4">
                 Invade Tech Solutions provides the following services:
               </p>
-              <ul className="space-y-2 text-gray-300">
+              <ul className="space-y-2 text-[#94A3B8]">
                 <li className="flex items-start">
                   <span className="text-cyan-500 mr-2">•</span>
                   <span>IT and Hardware Support</span>
@@ -112,7 +112,7 @@ const TermsOfService = () => {
                   <span>IT/Project Outsourcing</span>
                 </li>
               </ul>
-              <p className="text-gray-400 mt-4 text-sm">
+              <p className="text-[#94A3B8] mt-4 text-sm">
                 We reserve the right to modify, suspend, or discontinue any
                 aspect of our services at any time.
               </p>
@@ -123,16 +123,16 @@ const TermsOfService = () => {
           <div className="scroll-animate fade-in mb-12">
             <div className="flex items-center mb-6">
               <Users className="w-8 h-8 text-cyan-500 mr-3" />
-              <h2 className="text-3xl font-bold text-white">
+              <h2 className="text-3xl font-bold heading-gradient">
                 User Responsibilities
               </h2>
             </div>
 
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <p className="text-gray-300 mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
+              <p className="text-[#94A3B8] mb-4">
                 By using our services, you agree to:
               </p>
-              <ul className="space-y-3 text-gray-300">
+              <ul className="space-y-3 text-[#94A3B8]">
                 <li className="flex items-start">
                   <span className="text-cyan-500 mr-2">✓</span>
                   <span>Provide accurate, current, and complete information</span>
@@ -167,14 +167,14 @@ const TermsOfService = () => {
           <div className="scroll-animate fade-in mb-12">
             <div className="flex items-center mb-6">
               <Ban className="w-8 h-8 text-cyan-500 mr-3" />
-              <h2 className="text-3xl font-bold text-white">
+              <h2 className="text-3xl font-bold heading-gradient">
                 Prohibited Activities
               </h2>
             </div>
 
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <p className="text-gray-300 mb-4">You may not:</p>
-              <ul className="space-y-3 text-gray-300">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
+              <p className="text-[#94A3B8] mb-4">You may not:</p>
+              <ul className="space-y-3 text-[#94A3B8]">
                 <li className="flex items-start">
                   <span className="text-red-500 mr-2">✗</span>
                   <span>
@@ -216,11 +216,11 @@ const TermsOfService = () => {
 
           {/* Intellectual Property */}
           <div className="scroll-animate fade-in mb-12">
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <h2 className="text-2xl font-bold text-white mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">
                 Intellectual Property Rights
               </h2>
-              <p className="text-gray-300 leading-relaxed mb-4">
+              <p className="text-[#94A3B8] leading-relaxed mb-4">
                 All content, features, and functionality of our services,
                 including but not limited to text, graphics, logos, icons,
                 images, audio clips, video clips, data compilations, and
@@ -228,7 +228,7 @@ const TermsOfService = () => {
                 and are protected by Nigerian and international copyright,
                 trademark, and other intellectual property laws.
               </p>
-              <p className="text-gray-300 leading-relaxed">
+              <p className="text-[#94A3B8] leading-relaxed">
                 You may not reproduce, distribute, modify, create derivative
                 works of, publicly display, or exploit any of our content
                 without our prior written permission.
@@ -238,11 +238,11 @@ const TermsOfService = () => {
 
           {/* Payment Terms */}
           <div className="scroll-animate fade-in mb-12">
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <h2 className="text-2xl font-bold text-white mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">
                 Payment and Billing
               </h2>
-              <div className="space-y-3 text-gray-300">
+              <div className="space-y-3 text-[#94A3B8]">
                 <p>
                   <strong className="text-white">Fees:</strong> You agree to pay
                   all fees associated with the services you purchase according
@@ -272,18 +272,18 @@ const TermsOfService = () => {
           <div className="scroll-animate fade-in mb-12">
             <div className="flex items-center mb-6">
               <AlertTriangle className="w-8 h-8 text-cyan-500 mr-3" />
-              <h2 className="text-3xl font-bold text-white">
+              <h2 className="text-3xl font-bold heading-gradient">
                 Disclaimers and Limitations
               </h2>
             </div>
 
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
               <div className="space-y-4">
                 <div>
                   <h3 className="text-xl font-semibold text-cyan-500 mb-2">
                     "As Is" and "As Available"
                   </h3>
-                  <p className="text-gray-300">
+                  <p className="text-[#94A3B8]">
                     Our services are provided on an "as is" and "as available"
                     basis without warranties of any kind, either express or
                     implied. We do not guarantee that our services will be
@@ -295,7 +295,7 @@ const TermsOfService = () => {
                   <h3 className="text-xl font-semibold text-cyan-500 mb-2">
                     No Warranty
                   </h3>
-                  <p className="text-gray-300">
+                  <p className="text-[#94A3B8]">
                     We disclaim all warranties, including but not limited to
                     merchantability, fitness for a particular purpose, and
                     non-infringement.
@@ -306,7 +306,7 @@ const TermsOfService = () => {
                   <h3 className="text-xl font-semibold text-cyan-500 mb-2">
                     Limitation of Liability
                   </h3>
-                  <p className="text-gray-300">
+                  <p className="text-[#94A3B8]">
                     To the maximum extent permitted by law, Invade Tech
                     Solutions shall not be liable for any indirect, incidental,
                     special, consequential, or punitive damages, or any loss of
@@ -319,11 +319,11 @@ const TermsOfService = () => {
 
           {/* Indemnification */}
           <div className="scroll-animate fade-in mb-12">
-            <div className="bg-gray-900 rounded-lg p-8 border border-gray-800">
-              <h2 className="text-2xl font-bold text-white mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-8 card-glow">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">
                 Indemnification
               </h2>
-              <p className="text-gray-300 leading-relaxed">
+              <p className="text-[#94A3B8] leading-relaxed">
                 You agree to defend, indemnify, and hold harmless Invade Tech
                 Solutions and its officers, directors, employees, and agents
                 from and against any claims, damages, obligations, losses,
@@ -338,16 +338,16 @@ const TermsOfService = () => {
           <div className="scroll-animate fade-in mb-12">
             <div className="flex items-center mb-6">
               <Shield className="w-8 h-8 text-cyan-500 mr-3" />
-              <h2 className="text-3xl font-bold text-white">
+              <h2 className="text-3xl font-bold heading-gradient">
                 Service Level Agreement
               </h2>
             </div>
 
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <p className="text-gray-300 mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
+              <p className="text-[#94A3B8] mb-4">
                 For specific services, we commit to:
               </p>
-              <ul className="space-y-2 text-gray-300">
+              <ul className="space-y-2 text-[#94A3B8]">
                 <li className="flex items-start">
                   <span className="text-cyan-500 mr-2">•</span>
                   <span>
@@ -377,7 +377,7 @@ const TermsOfService = () => {
                   </span>
                 </li>
               </ul>
-              <p className="text-gray-400 mt-4 text-sm">
+              <p className="text-[#94A3B8] mt-4 text-sm">
                 Detailed SLA terms are provided in individual service
                 agreements.
               </p>
@@ -386,18 +386,18 @@ const TermsOfService = () => {
 
           {/* Termination */}
           <div className="scroll-animate fade-in mb-12">
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <h2 className="text-2xl font-bold text-white mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">
                 Termination
               </h2>
-              <p className="text-gray-300 leading-relaxed mb-4">
+              <p className="text-[#94A3B8] leading-relaxed mb-4">
                 We reserve the right to suspend or terminate your access to our
                 services at any time, without notice, for conduct that we
                 believe violates these Terms or is harmful to other users, us,
                 or third parties, or for any other reason at our sole
                 discretion.
               </p>
-              <p className="text-gray-300 leading-relaxed">
+              <p className="text-[#94A3B8] leading-relaxed">
                 You may terminate your account at any time by contacting us.
                 Upon termination, your right to use our services will
                 immediately cease.
@@ -407,16 +407,16 @@ const TermsOfService = () => {
 
           {/* Governing Law */}
           <div className="scroll-animate fade-in mb-12">
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <h2 className="text-2xl font-bold text-white mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">
                 Governing Law and Dispute Resolution
               </h2>
-              <p className="text-gray-300 leading-relaxed mb-4">
+              <p className="text-[#94A3B8] leading-relaxed mb-4">
                 These Terms shall be governed by and construed in accordance
                 with the laws of the Federal Republic of Nigeria, without
                 regard to its conflict of law provisions.
               </p>
-              <p className="text-gray-300 leading-relaxed">
+              <p className="text-[#94A3B8] leading-relaxed">
                 Any disputes arising from these Terms or your use of our
                 services shall be resolved through arbitration in Lagos,
                 Nigeria, in accordance with the Arbitration and Conciliation
@@ -427,17 +427,17 @@ const TermsOfService = () => {
 
           {/* Changes to Terms */}
           <div className="scroll-animate fade-in mb-12">
-            <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <h2 className="text-2xl font-bold text-white mb-4">
+            <div className="bg-[#0B1224] rounded-lg p-6 card-glow">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">
                 Changes to These Terms
               </h2>
-              <p className="text-gray-300 leading-relaxed mb-4">
+              <p className="text-[#94A3B8] leading-relaxed mb-4">
                 We reserve the right to modify these Terms at any time. If we
                 make material changes, we will notify you by email or by
                 posting a notice on our website prior to the effective date of
                 the changes.
               </p>
-              <p className="text-gray-300 leading-relaxed">
+              <p className="text-[#94A3B8] leading-relaxed">
                 Your continued use of our services after the effective date of
                 the revised Terms constitutes your acceptance of the changes.
               </p>
@@ -447,12 +447,12 @@ const TermsOfService = () => {
           {/* Contact Information */}
           <div className="scroll-animate fade-in">
             <div className="bg-gradient-to-r from-cyan-500/10 to-blue-500/10 rounded-lg p-8 border border-cyan-500/20">
-              <h2 className="text-2xl font-bold text-white mb-4">Contact Us</h2>
-              <p className="text-gray-300 mb-4">
+              <h2 className="text-2xl font-bold heading-gradient mb-4">Contact Us</h2>
+              <p className="text-[#94A3B8] mb-4">
                 If you have any questions about these Terms of Service, please
                 contact us:
               </p>
-              <div className="space-y-2 text-gray-300">
+              <div className="space-y-2 text-[#94A3B8]">
                 <p>
                   <strong className="text-white">Invade Tech Solutions</strong>
                 </p>

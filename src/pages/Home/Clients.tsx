@@ -28,14 +28,14 @@ const Clients = () => {
   }, []);
 
   return (
-    <section className="py-20 bg-gray-950">
+    <section className="py-20 md:py-24 bg-navy-section">
       <div className="max-w-7xl mx-auto px-6">
         {/* Section Header */}
         <div className="text-center mb-16 scroll-animate fade-in">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold heading-gradient mb-4">
             Trusted by <span className="text-cyan-500">Brands You Know</span>
           </h2>
-          <p className="text-gray-300 text-lg max-w-3xl mx-auto">
+          <p className="text-[#94A3B8] text-lg max-w-3xl mx-auto">
             Delivering enterprise-grade reliability, secure cloud setups, and
             rapid IT support to growing sector leaders.
           </p>
@@ -46,7 +46,7 @@ const Clients = () => {
           {clients.map((client, index) => (
             <div
               key={client.id}
-              className="scroll-animate fade-in bg-gray-900 rounded-2xl overflow-hidden border border-gray-800 hover:border-cyan-500 transition-all duration-500 group hover:shadow-2xl hover:shadow-cyan-500/10 flex flex-col"
+              className="scroll-animate fade-in bg-[#0B1224] rounded-2xl overflow-hidden card-glow transition-all duration-500 group flex flex-col"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               {/* Logo/Image Header - Set to cover the layout */}
@@ -71,7 +71,7 @@ const Clients = () => {
                   }}
                 />
                 {/* Immersive overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/20 to-transparent opacity-80" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0B1224] via-[#0B1224]/20 to-transparent opacity-80" />
                 
                 {/* Badge on Image */}
                 <div className="absolute bottom-4 left-6 flex items-center text-cyan-500">
@@ -89,12 +89,12 @@ const Clients = () => {
                     {client.name}
                   </h3>
                   <div className="w-12 h-1 bg-cyan-500 rounded-full mb-4 transform origin-left group-hover:scale-x-150 transition-transform duration-500" />
-                  <p className="text-gray-400 font-medium">
+                  <p className="text-[#94A3B8] font-medium">
                     {client.industry}
                   </p>
                 </div>
 
-                <div className="pt-6 border-t border-gray-800/50">
+                <div className="pt-6 border-t border-[#22d3ee]/15">
                   <span className="text-sm text-gray-500 italic">
                     Trusted across the {client.industry} sector.
                   </span>
@@ -109,15 +109,15 @@ const Clients = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div>
               <div className="text-4xl font-bold text-cyan-500 mb-2">3+</div>
-              <div className="text-gray-300">Major Clients</div>
+              <div className="text-[#94A3B8]">Major Clients</div>
             </div>
             <div>
               <div className="text-4xl font-bold text-cyan-500 mb-2">100%</div>
-              <div className="text-gray-300">Client Satisfaction</div>
+              <div className="text-[#94A3B8]">Client Satisfaction</div>
             </div>
             <div>
               <div className="text-4xl font-bold text-cyan-500 mb-2">6+</div>
-              <div className="text-gray-300">Years Experience</div>
+              <div className="text-[#94A3B8]">Years Experience</div>
             </div>
           </div>
         </div>

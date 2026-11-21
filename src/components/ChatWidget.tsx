@@ -144,9 +144,9 @@ Your role:
 
       {/* Chat Widget */}
       {isOpen && (
-        <div className="fixed bottom-6 right-6 w-96 h-[600px] bg-slate-900 border border-slate-700 rounded-2xl shadow-2xl flex flex-col z-50 overflow-hidden">
+        <div className="fixed bottom-6 right-6 w-96 h-[600px] bg-slate-900 border border-cyan-500/20 rounded-2xl shadow-2xl flex flex-col z-50 overflow-hidden">
           {/* Header */}
-          <div className="bg-gradient-to-r from-slate-800 to-slate-900 border-b border-slate-700 px-5 py-4 flex items-center justify-between">
+          <div className="bg-gradient-to-r from-slate-800 to-slate-900 border-b border-cyan-500/20 px-5 py-4 flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 bg-gradient-to-br from-cyan-500 to-blue-500 rounded-lg flex items-center justify-center text-white font-bold text-sm">
                 IT
@@ -161,7 +161,7 @@ Your role:
             </div>
             <button
               onClick={() => setIsOpen(false)}
-              className="w-7 h-7 rounded-lg border border-slate-600 text-slate-400 hover:bg-slate-700 flex items-center justify-center transition-colors"
+              className="w-7 h-7 rounded-lg border border-cyan-500/20 text-slate-400 hover:bg-slate-700 flex items-center justify-center transition-colors"
             >
               ✕
             </button>
@@ -217,7 +217,7 @@ Your role:
           )}
 
           {/* Input */}
-          <div className="border-t border-slate-700 p-4 flex gap-2">
+          <div className="border-t border-cyan-500/20 p-4 flex gap-2">
             <input
               type="text"
               value={input}
@@ -229,7 +229,7 @@ Your role:
                 }
               }}
               placeholder="Ask me anything..."
-              className="flex-1 bg-slate-800 border border-slate-600 rounded-lg px-3 py-2 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500 transition-colors"
+              className="flex-1 bg-slate-800 border border-cyan-500/20 rounded-lg px-3 py-2 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500 transition-colors"
             />
             <button
               onClick={sendMessage}

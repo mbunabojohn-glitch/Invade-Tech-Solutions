@@ -10,7 +10,7 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-gray-900 border-t border-gray-800 overflow-x-hidden">
+    <footer className="bg-navy-section border-t border-[#22d3ee]/15 overflow-x-hidden">
       <div className="max-w-7xl mx-auto px-6 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Company Info */}
@@ -18,7 +18,7 @@ const Footer = () => {
             <h3 className="text-white font-bold text-xl mb-4">
               Invade Tech Solutions
             </h3>
-            <p className="text-gray-400 mb-4">
+            <p className="text-[#94A3B8] mb-4">
               Empowering businesses with cutting-edge technology and expert IT
               solutions.
             </p>
@@ -27,7 +27,7 @@ const Footer = () => {
                 href="https://www.facebook.com/share/1FLJ62ZZCV/?mibextid=wwXIfr"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-cyan-500 transition-colors"
+                className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
               >
                 <svg
                   className="w-5 h-5"
@@ -46,7 +46,7 @@ const Footer = () => {
                 href="https://www.instagram.com/invade_tech?igsh=MW56ejg0eHFpZ3dpdA%3D%3D&utm_source=qr"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-cyan-500 transition-colors"
+                className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
               >
                 <svg
                   className="w-5 h-5"
@@ -65,7 +65,7 @@ const Footer = () => {
                 href="https://www.linkedin.com/company/invade-tech-solutions/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-cyan-500 transition-colors"
+                className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
               >
                 <svg
                   className="w-5 h-5"
@@ -90,7 +90,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/"
-                  className="text-gray-400 hover:text-cyan-500 transition-colors"
+                  className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
                 >
                   Home
                 </Link>
@@ -98,7 +98,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/about"
-                  className="text-gray-400 hover:text-cyan-500 transition-colors"
+                  className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
                 >
                   About Us
                 </Link>
@@ -106,7 +106,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/services"
-                  className="text-gray-400 hover:text-cyan-500 transition-colors"
+                  className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
                 >
                   Services
                 </Link>
@@ -114,7 +114,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/courses"
-                  className="text-gray-400 hover:text-cyan-500 transition-colors"
+                  className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
                 >
                   Courses
                 </Link>
@@ -122,7 +122,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/contact"
-                  className="text-gray-400 hover:text-cyan-500 transition-colors"
+                  className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
                 >
                   Contact
                 </Link>
@@ -130,7 +130,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/tech-buzz"
-                  className="text-gray-400 hover:text-cyan-500 transition-colors"
+                  className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
                 >
                   Tech Buzz
                 </Link>
@@ -145,7 +145,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/services"
-                  className="text-gray-400 hover:text-cyan-500 transition-colors"
+                  className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
                 >
                   IT & Hardware Support
                 </Link>
@@ -153,7 +153,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/services"
-                  className="text-gray-400 hover:text-cyan-500 transition-colors"
+                  className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
                 >
                   Cloud Infrastructure
                 </Link>
@@ -161,7 +161,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/services"
-                  className="text-gray-400 hover:text-cyan-500 transition-colors"
+                  className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
                 >
                   Hardware Procurement
                 </Link>
@@ -169,7 +169,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/services"
-                  className="text-gray-400 hover:text-cyan-500 transition-colors"
+                  className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
                 >
                   IT Training
                 </Link>
@@ -177,7 +177,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/services"
-                  className="text-gray-400 hover:text-cyan-500 transition-colors"
+                  className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
                 >
                   IT/Project Outsourcing
                 </Link>
@@ -189,15 +189,15 @@ const Footer = () => {
           <div>
             <h3 className="text-white font-bold text-lg mb-4">Contact Us</h3>
             <ul className="space-y-3">
-              <li className="flex items-start text-gray-400">
+              <li className="flex items-start text-[#94A3B8]">
                 <MapPin className="w-5 h-5 text-cyan-500 mr-2 flex-shrink-0 mt-0.5" />
                 <span>Lagos, Nigeria</span>
               </li>
-              <li className="flex items-start text-gray-400">
+              <li className="flex items-start text-[#94A3B8]">
                 <Phone className="w-5 h-5 text-cyan-500 mr-2 flex-shrink-0 mt-0.5" />
                 <span>+234 706 624 4364</span>
               </li>
-              <li className="flex items-start text-gray-400">
+              <li className="flex items-start text-[#94A3B8]">
                 <Mail className="w-5 h-5 text-cyan-500 mr-2 flex-shrink-0 mt-0.5" />
                 <a
                   href="mailto:Admin@invadetechsolutionz.com"
@@ -211,29 +211,29 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-gray-800 mt-8 pt-8">
+        <div className="border-t border-[#22d3ee]/15 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
-            <p className="text-gray-400 text-sm mb-4 md:mb-0">
+            <p className="text-[#94A3B8] text-sm mb-4 md:mb-0">
               © {currentYear} Invade Tech Solutions. All rights reserved.
             </p>
             <div className="flex flex-wrap justify-center md:justify-end gap-4 text-sm">
               <Link
                 to="/privacy-policy"
-                className="text-gray-400 hover:text-cyan-500 transition-colors"
+                className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
               >
                 Privacy Policy
               </Link>
               <span className="text-gray-600">•</span>
               <Link
                 to="/terms-of-service"
-                className="text-gray-400 hover:text-cyan-500 transition-colors"
+                className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
               >
                 Terms of Service
               </Link>
               <span className="text-gray-600">•</span>
               <Link
                 to="/cookie-policy"
-                className="text-gray-400 hover:text-cyan-500 transition-colors"
+                className="text-[#94A3B8] hover:text-cyan-500 transition-colors"
               >
                 Cookie Policy
               </Link>

@@ -38,7 +38,7 @@ const TestimonialCarousel = () => {
           slide changes, not on every render, so there is no jump. */}
       <div
         key={current}
-        className="animate-testimonial-flow bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden shadow-lg shadow-cyan-500/5"
+        className="animate-testimonial-flow bg-[#0B1224] card-glow rounded-2xl overflow-hidden"
       >
         <div className="flex flex-col md:flex-row">
           {/* Photo */}
@@ -61,7 +61,7 @@ const TestimonialCarousel = () => {
             </h3>
 
             <div className="flex flex-wrap items-center gap-2 mb-6">
-              <span className="text-gray-400 line-through">
+              <span className="text-[#94A3B8] line-through">
                 {testimonial.previousRole}
               </span>
               <ArrowRight className="w-4 h-4 text-cyan-400" />
@@ -70,11 +70,11 @@ const TestimonialCarousel = () => {
               </span>
             </div>
 
-            <p className="text-sm text-gray-400 mb-2">
+            <p className="text-sm text-[#94A3B8] mb-2">
               <span className="font-semibold text-cyan-400">Training:</span>{" "}
               {testimonial.training}
             </p>
-            <p className="text-sm text-gray-400">
+            <p className="text-sm text-[#94A3B8]">
               <span className="font-semibold text-cyan-400">Current Role:</span>{" "}
               {testimonial.currentRole}
             </p>

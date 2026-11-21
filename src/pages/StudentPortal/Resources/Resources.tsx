@@ -39,7 +39,7 @@ function PageLoader({ text }: { text: string }) {
     <div className="flex items-center justify-center h-64">
       <div className="text-center">
         <Loader2 className="w-10 h-10 text-cyan-500 animate-spin mx-auto mb-3" />
-        <p className="text-gray-400">{text}</p>
+        <p className="text-[#94A3B8]">{text}</p>
       </div>
     </div>
   );
@@ -77,8 +77,8 @@ export function Resources() {
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 sm:gap-6">
         <div>
-          <h2 className="text-2xl font-bold text-white">Resources</h2>
-          <p className="text-gray-400 mt-1">
+          <h2 className="text-2xl font-bold heading-gradient">Resources</h2>
+          <p className="text-[#94A3B8] mt-1">
             Course materials, lecture notes, and recordings.
           </p>
         </div>
@@ -94,11 +94,11 @@ export function Resources() {
         </div>
       </div>
 
-      <div className="bg-slate-900 rounded-xl border border-slate-800 divide-y divide-slate-800">
+      <div className="bg-slate-900 card-glow rounded-xl divide-y divide-slate-800">
         {filtered.length === 0 ? (
           <div className="text-center py-14">
             <FileText className="w-10 h-10 text-gray-600 mx-auto mb-3" />
-            <p className="text-gray-400">
+            <p className="text-[#94A3B8]">
               {search
                 ? "No resources match your search."
                 : "No resources uploaded yet."}

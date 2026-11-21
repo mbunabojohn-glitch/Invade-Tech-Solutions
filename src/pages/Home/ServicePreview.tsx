@@ -36,14 +36,14 @@ const ServicePreview = () => {
   }, []);
 
   return (
-    <section className="py-20 bg-gray-900">
+    <section className="py-20 md:py-24 bg-navy-section-alt">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16 scroll-animate fade-in">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold heading-gradient mb-4">
             Our <span className="text-cyan-500">Services</span>
           </h2>
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+          <p className="text-[#94A3B8] text-lg max-w-2xl mx-auto">
             Comprehensive IT solutions designed to empower your business and
             drive digital transformation
           </p>
@@ -69,7 +69,7 @@ const ServicePreview = () => {
             >
               <Link
                 to="/services"
-                className="group relative h-80 overflow-hidden rounded-lg scroll-animate fade-in block w-full"
+                className="group relative h-80 overflow-hidden rounded-lg card-glow scroll-animate fade-in block w-full"
               >
                 {/* Background: Image */}
                 {(() => {

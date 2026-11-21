@@ -102,7 +102,7 @@ const Career = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gray-900">
+    <div className="min-h-screen bg-navy-page">
       {/* Hero Section */}
       <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
         {/* Background Image */}
@@ -112,15 +112,15 @@ const Career = () => {
             alt="Career Background"
             className="w-full h-full object-cover opacity-40"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-gray-900/80 via-gray-900/70 to-gray-900"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-[#030712]/80 via-[#0B1224]/70 to-[#030712]"></div>
         </div>
 
         {/* Hero Content */}
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
-          <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 scroll-animate fade-in-up">
+          <h1 className="text-5xl md:text-7xl font-bold heading-gradient mb-6 scroll-animate fade-in-up">
             Join Our <span className="text-cyan-500">Team</span>
           </h1>
-          <p className="text-xl text-gray-300 mb-8 scroll-animate fade-in-up delay-100">
+          <p className="text-xl text-[#94A3B8] mb-8 scroll-animate fade-in-up delay-100">
             Shape the future of IT with us. We're looking for passionate
             individuals who want to make a real impact in the world of
             technology.
@@ -129,13 +129,13 @@ const Career = () => {
       </section>
 
       {/* Why Join Us Section */}
-      <section className="py-20 bg-gray-900/50">
+      <section className="py-20 md:py-24 bg-navy-section-alt">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16 scroll-animate fade-in">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold heading-gradient mb-4">
               Why Work at <span className="text-cyan-500">Invade Tech Solutions</span>?
             </h2>
-            <p className="text-gray-400 max-w-2xl mx-auto">
+            <p className="text-[#94A3B8] max-w-2xl mx-auto">
               We offer more than just a job. We provide a platform for you to grow, 
               innovate, and excel in your professional journey.
             </p>
@@ -145,14 +145,14 @@ const Career = () => {
             {benefits.map((benefit, index) => (
               <div 
                 key={index} 
-                className="bg-gray-800/40 p-8 rounded-2xl border border-gray-700 hover:border-cyan-500/50 transition-all duration-300 group scroll-animate fade-in"
+                className="bg-[#0B1224] p-8 rounded-2xl card-glow transition-all duration-300 group scroll-animate fade-in"
                 style={{ transitionDelay: `${index * 100}ms` }}
               >
                 <div className="w-14 h-14 bg-cyan-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                   <benefit.icon className="w-8 h-8 text-cyan-500" />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">{benefit.title}</h3>
-                <p className="text-gray-400">{benefit.description}</p>
+                <p className="text-[#94A3B8]">{benefit.description}</p>
               </div>
             ))}
           </div>
@@ -160,14 +160,14 @@ const Career = () => {
       </section>
 
       {/* Current Openings Section */}
-      <section className="py-20">
+      <section className="py-20 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 scroll-animate fade-in">
             <div className="mb-6 md:mb-0">
-              <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+              <h2 className="text-3xl md:text-4xl font-bold heading-gradient mb-4">
                 Current <span className="text-cyan-500">Openings</span>
               </h2>
-              <p className="text-gray-400">
+              <p className="text-[#94A3B8]">
                 Explore our latest job opportunities and find your perfect role.
               </p>
             </div>
@@ -181,13 +181,13 @@ const Career = () => {
             {jobs.map((job, index) => (
               <div 
                 key={index} 
-                className="bg-gray-800/30 p-6 md:p-8 rounded-2xl border border-gray-700 hover:border-cyan-500/30 hover:bg-gray-800/50 transition-all duration-300 group flex flex-col md:flex-row md:items-center justify-between gap-6 scroll-animate fade-in"
+                className="bg-[#0B1224] p-6 md:p-8 rounded-2xl card-glow transition-all duration-300 group flex flex-col md:flex-row md:items-center justify-between gap-6 scroll-animate fade-in"
               >
                 <div className="space-y-3">
                   <h3 className="text-xl md:text-2xl font-bold text-white group-hover:text-cyan-500 transition-colors">
                     {job.title}
                   </h3>
-                  <div className="flex flex-wrap gap-4 text-sm text-gray-400">
+                  <div className="flex flex-wrap gap-4 text-sm text-[#94A3B8]">
                     <div className="flex items-center space-x-1">
                       <Users className="w-4 h-4" />
                       <span>{job.department}</span>
@@ -218,12 +218,12 @@ const Career = () => {
       </section>
 
       {/* Spontaneous Application CTA */}
-      <section className="py-20 bg-gray-950">
+      <section className="py-20 md:py-24 bg-navy-section">
         <div className="max-w-5xl mx-auto px-4 text-center scroll-animate fade-in">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+          <h2 className="text-3xl md:text-4xl font-bold heading-gradient mb-6">
             Don't see a role that fits?
           </h2>
-          <p className="text-xl text-gray-400 mb-10">
+          <p className="text-xl text-[#94A3B8] mb-10">
             We're always on the lookout for exceptional talent. Send us your CV 
             and we'll keep you in mind for future openings.
           </p>

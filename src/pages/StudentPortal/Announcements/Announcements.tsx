@@ -54,14 +54,14 @@ export default function Announcements() {
   return (
     <div className="p-6">
       <div className="mb-6">
-        <h1 className="text-2xl font-bold text-white">Announcements</h1>
-        <p className="text-gray-400 mt-1">Important updates and notices from your instructors.</p>
+        <h1 className="text-2xl font-bold heading-gradient">Announcements</h1>
+        <p className="text-[#94A3B8] mt-1">Important updates and notices from your instructors.</p>
       </div>
 
       {error && <p className="text-red-400 mb-4">{error}</p>}
 
       {announcements.length === 0 ? (
-        <div className="text-center py-16 text-gray-400">
+        <div className="text-center py-16 text-[#94A3B8]">
           <p className="text-4xl mb-4">📢</p>
           <p className="text-lg">No announcements at the moment</p>
           <p className="text-sm mt-1">Check back later for updates</p>
@@ -71,7 +71,7 @@ export default function Announcements() {
           {announcements.map((announcement) => {
             const priority = priorityConfig[announcement.priority] || priorityConfig.normal;
             return (
-              <div key={announcement._id} className="bg-gray-800/50 border border-gray-700/50 rounded-xl p-5">
+              <div key={announcement._id} className="bg-[#0B1224] card-glow rounded-xl p-5">
                 <div className="flex items-start justify-between gap-4 mb-3">
                   <div className="flex items-center gap-3 flex-wrap">
                     <span className={`px-2 py-1 rounded-full text-xs font-semibold ${priority.className}`}>
@@ -94,7 +94,7 @@ export default function Announcements() {
                   </span>
                 </div>
                 <h3 className="text-white font-semibold text-lg mb-2">{announcement.title}</h3>
-                <p className="text-gray-400 leading-relaxed">{announcement.message}</p>
+                <p className="text-[#94A3B8] leading-relaxed">{announcement.message}</p>
               </div>
             );
           })}

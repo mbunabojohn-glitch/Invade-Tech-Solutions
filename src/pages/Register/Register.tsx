@@ -196,7 +196,7 @@ export default function Register() {
   // Shown after a successful submission — replaces the form
   if (isSuccess) {
     return (
-      <div className="min-h-screen bg-gray-950 flex items-center justify-center px-4 py-20">
+      <div className="min-h-screen bg-navy-page flex items-center justify-center px-4 py-20">
         {/* Subtle grid background pattern */}
         <div
           className="absolute inset-0 opacity-5"
@@ -211,10 +211,10 @@ export default function Register() {
           <div className="w-20 h-20 bg-cyan-500/10 border border-cyan-500/30 rounded-full flex items-center justify-center mx-auto mb-6 animate-pulse">
             <CheckCircle2 className="w-10 h-10 text-cyan-400" />
           </div>
-          <h2 className="text-3xl font-bold text-white mb-3">
+          <h2 className="text-3xl font-bold heading-gradient mb-3">
             Registration Successful!
           </h2>
-          <p className="text-gray-400 mb-2">
+          <p className="text-[#94A3B8] mb-2">
             Welcome to Invade Tech Solution's learning platform.
           </p>
           <p className="text-gray-500 text-sm mb-8">
@@ -244,7 +244,7 @@ export default function Register() {
 
   // ─── Main Registration Form ───────────────────────────────────────────────
   return (
-    <div className="min-h-screen bg-gray-950 flex items-center justify-center px-4 py-20 relative overflow-hidden">
+    <div className="min-h-screen bg-navy-page flex items-center justify-center px-4 py-20 relative overflow-hidden">
       {/* ── Background: subtle circuit-board grid (matches your hero section) ── */}
       <div
         className="absolute inset-0 opacity-5"
@@ -268,10 +268,10 @@ export default function Register() {
           <div className="w-16 h-16 bg-cyan-500/10 border border-cyan-500/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
             <GraduationCap className="w-8 h-8 text-cyan-400" />
           </div>
-          <h1 className="text-3xl md:text-4xl font-bold text-white mb-2">
+          <h1 className="text-3xl md:text-4xl font-bold heading-gradient mb-2">
             Register for a Course
           </h1>
-          <p className="text-gray-400">
+          <p className="text-[#94A3B8]">
             Join Invade Tech Solution's learning platform and grow your IT
             career.
           </p>
@@ -288,11 +288,11 @@ export default function Register() {
         </div>
 
         {/* Form card */}
-        <div className="bg-slate-900/80 backdrop-blur-sm border border-slate-800 rounded-2xl p-8 shadow-2xl">
+        <div className="bg-[#0B1224]/80 backdrop-blur-sm card-glow rounded-2xl p-8">
           <form onSubmit={handleSubmit} noValidate className="space-y-5">
             {/* ── Row 1: Full Name ────────────────────────────────────────── */}
             <div>
-              <label className="block text-sm font-medium text-gray-300 mb-1.5">
+              <label className="block text-sm font-medium text-[#94A3B8] mb-1.5">
                 Full Name <span className="text-cyan-400">*</span>
               </label>
               <div className="relative">
@@ -319,7 +319,7 @@ export default function Register() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
               {/* Email */}
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-1.5">
+                <label className="block text-sm font-medium text-[#94A3B8] mb-1.5">
                   Email Address <span className="text-cyan-400">*</span>
                 </label>
                 <div className="relative">
@@ -344,7 +344,7 @@ export default function Register() {
 
               {/* Password */}
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-1.5">
+                <label className="block text-sm font-medium text-[#94A3B8] mb-1.5">
                   Password <span className="text-cyan-400">*</span>
                 </label>
                 <div className="relative">
@@ -376,7 +376,7 @@ export default function Register() {
 
               {/* Phone */}
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-1.5">
+                <label className="block text-sm font-medium text-[#94A3B8] mb-1.5">
                   Phone Number <span className="text-cyan-400">*</span>
                 </label>
                 <div className="relative">
@@ -402,7 +402,7 @@ export default function Register() {
 
             {/* ── Row 3: Course Selection ─────────────────────────────────── */}
             <div>
-              <label className="block text-sm font-medium text-gray-300 mb-1.5">
+              <label className="block text-sm font-medium text-[#94A3B8] mb-1.5">
                 Course / Webinar{" "}
                 <span className="text-gray-600 font-normal">(optional)</span>
               </label>
@@ -440,7 +440,7 @@ export default function Register() {
 
             {/* ── Row 4: Educational Background ──────────────────────────── */}
             <div>
-              <label className="block text-sm font-medium text-gray-300 mb-1.5">
+              <label className="block text-sm font-medium text-[#94A3B8] mb-1.5">
                 Educational Background <span className="text-cyan-400">*</span>
               </label>
               <div className="relative">
@@ -479,7 +479,7 @@ export default function Register() {
 
             {/* ── Row 5: Message / Questions (optional) ──────────────────── */}
             <div>
-              <label className="block text-sm font-medium text-gray-300 mb-1.5">
+              <label className="block text-sm font-medium text-[#94A3B8] mb-1.5">
                 Message or Questions{" "}
                 <span className="text-gray-600 font-normal">(optional)</span>
               </label>
@@ -521,14 +521,14 @@ export default function Register() {
               By registering, you agree to our{" "}
               <Link
                 to="/terms-of-service"
-                className="text-gray-500 hover:text-gray-400 underline underline-offset-2"
+                className="text-gray-500 hover:text-[#94A3B8] underline underline-offset-2"
               >
                 Terms of Service
               </Link>{" "}
               and{" "}
               <Link
                 to="/privacy-policy"
-                className="text-gray-500 hover:text-gray-400 underline underline-offset-2"
+                className="text-gray-500 hover:text-[#94A3B8] underline underline-offset-2"
               >
                 Privacy Policy
               </Link>

@@ -26,14 +26,14 @@ const Testimonials = () => {
   }, []);
 
   return (
-    <section className="py-20 md:py-12 bg-gray-950">
+    <section className="py-20 md:py-16 bg-navy-section">
       <div className="max-w-7xl mx-auto px-6">
         {/* Section Header */}
         <div className="text-center mb-16 scroll-animate fade-in">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold heading-gradient mb-4">
             Client <span className="text-cyan-500">Success Stories</span>
           </h2>
-          <p className="text-gray-300 text-lg max-w-3xl mx-auto">
+          <p className="text-[#94A3B8] text-lg max-w-3xl mx-auto">
             Real people who transformed their careers with Invade Tech
             Solutions.
           </p>

@@ -57,7 +57,7 @@ const Services = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gray-900">
+    <div className="min-h-screen bg-navy-page">
       {/* Hero Section */}
       <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
         {/* Background Image */}
@@ -67,17 +67,17 @@ const Services = () => {
             alt="Services Background"
             className="w-full h-full object-cover opacity-40"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-gray-900/80 via-gray-900/70 to-gray-900"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-[#030712]/80 via-[#0B1224]/70 to-[#030712]"></div>
         </div>
 
         {/* Hero Content */}
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
           <h1
-            className="text-5xl md:text-7xl font-bold text-white mb-6 scroll-animate slide-right"
+            className="text-5xl md:text-7xl font-bold heading-gradient mb-6 scroll-animate slide-right"
           >
             Our <span className="text-cyan-500">Services</span>
           </h1>
-          <p className="text-xl text-gray-300 mb-8 scroll-animate slide-left">
+          <p className="text-xl text-[#94A3B8] mb-8 scroll-animate slide-left">
             We provide comprehensive IT solutions designed to empower your
             business, enhance productivity, and drive digital transformation.
           </p>
@@ -85,7 +85,7 @@ const Services = () => {
       </section>
 
       {/* Services List Section */}
-      <section className="py-20">
+      <section className="py-20 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="space-y-32">
             {services.map((service: ApiService | StaticService, index: number) => {
@@ -101,7 +101,7 @@ const Services = () => {
                   <div className={`w-full lg:w-1/2 scroll-animate ${index % 2 === 0 ? 'slide-right' : 'slide-left'}`}>
                     <div className="relative group">
                       <div className="absolute -inset-4 bg-cyan-500/20 rounded-xl blur-xl group-hover:bg-cyan-500/30 transition-all duration-500"></div>
-                      <div className="relative overflow-hidden rounded-2xl border border-gray-800 bg-gray-900 shadow-2xl">
+                      <div className="relative overflow-hidden rounded-2xl card-glow bg-[#0B1224]">
                         {(() => {
                           const imageUrl = resolveServiceImage(service.image, service.id);
                           return imageUrl ? (
@@ -111,12 +111,12 @@ const Services = () => {
                               className="w-full h-[400px] object-cover transition-transform duration-700 group-hover:scale-105"
                             />
                           ) : (
-                            <div className="w-full h-[400px] flex items-center justify-center bg-gradient-to-br from-gray-800 to-gray-900">
+                            <div className="w-full h-[400px] flex items-center justify-center bg-gradient-to-br from-[#0B1224] to-[#030712]">
                               <Icon className="w-32 h-32 text-cyan-500 opacity-50" />
                             </div>
                           );
                         })()}
-                        <div className="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-60"></div>
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#030712] via-transparent to-transparent opacity-60"></div>
                       </div>
                     </div>
                   </div>
@@ -127,10 +127,10 @@ const Services = () => {
                       <Icon className="w-4 h-4" />
                       <span>{('shortTitle' in service) ? service.shortTitle : `Service ${index + 1}`}</span>
                     </div>
-                    <h2 className="text-3xl md:text-4xl font-bold text-white">
+                    <h2 className="text-3xl md:text-4xl font-bold heading-gradient">
                       {service.title}
                     </h2>
-                    <p className="text-lg text-gray-400 leading-relaxed">
+                    <p className="text-lg text-[#94A3B8] leading-relaxed">
                       {service.description}
                     </p>
                     
@@ -139,7 +139,7 @@ const Services = () => {
                         {service.features.map((feature: string, fIndex: number) => (
                           <div key={fIndex} className="flex items-start space-x-3">
                             <CheckCircle className="w-5 h-5 text-cyan-500 mt-1 flex-shrink-0" />
-                            <span className="text-gray-300">{feature}</span>
+                            <span className="text-[#94A3B8]">{feature}</span>
                           </div>
                         ))}
                       </div>
@@ -167,7 +167,7 @@ const Services = () => {
                           </Link>
                           <button
                             onClick={() => navigate("/student/login")}
-                            className="bg-gray-800 text-white hover:bg-gray-700 px-6 py-3 rounded-lg font-semibold transition-all duration-300 flex items-center space-x-2 border border-gray-700"
+                            className="bg-[#0B1224] text-white hover:bg-[#0B1224]/60 px-6 py-3 rounded-lg font-semibold transition-all duration-300 flex items-center space-x-2 border border-[#22d3ee]/15"
                           >
                             <span>Student Login</span>
                             <ArrowRight className="w-5 h-5" />
@@ -185,14 +185,14 @@ const Services = () => {
 
       {/* 
         CTA Section: Bottom of the page encouragement to contact the company
-        - bg-gray-950: Slightly darker background than the rest of the page for contrast
+        - bg-navy-section: Consistently navy-tinted background for contrast
       */}
-      <section className="py-20 bg-gray-950">
+      <section className="py-20 md:py-24 bg-navy-section">
         <div className="max-w-5xl mx-auto px-4 text-center scroll-animate fade-in">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+          <h2 className="text-3xl md:text-4xl font-bold heading-gradient mb-6">
             Ready to Transform Your IT Infrastructure?
           </h2>
-          <p className="text-xl text-gray-400 mb-10">
+          <p className="text-xl text-[#94A3B8] mb-10">
             Contact us today for a consultation and let us help you build 
             a more efficient and secure business environment.
           </p>

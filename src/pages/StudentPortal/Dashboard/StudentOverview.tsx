@@ -84,7 +84,7 @@ export default function StudentOverview() {
       <div className="flex items-center justify-center h-64">
         <div className="text-center">
           <div className="w-16 h-16 border-4 border-cyan-500 border-t-transparent rounded-full animate-spin mx-auto mb-4" />
-          <p className="text-gray-400">Loading your dashboard...</p>
+          <p className="text-[#94A3B8]">Loading your dashboard...</p>
         </div>
       </div>
     );
@@ -93,10 +93,10 @@ export default function StudentOverview() {
   return (
     <div className="space-y-6">
       <div>
-        <h2 className="text-2xl font-bold text-white">
+        <h2 className="text-2xl font-bold heading-gradient">
           Welcome back, {studentUser?.fullName || "Student"}! 👋
         </h2>
-        <p className="text-gray-400 mt-1">
+        <p className="text-[#94A3B8] mt-1">
           {new Date().toLocaleDateString("en-US", {
             weekday: "long",
             year: "numeric",
@@ -107,13 +107,13 @@ export default function StudentOverview() {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
-        <div className="bg-slate-900 rounded-xl border border-slate-800 p-6">
+        <div className="bg-slate-900 card-glow rounded-xl p-6">
           <div className="flex items-center justify-between">
             <div>
-              <p className="text-sm font-medium text-gray-400">
+              <p className="text-sm font-medium text-[#94A3B8]">
                 Classes Enrolled
               </p>
-              <p className="text-3xl font-bold text-white mt-2">
+              <p className="text-3xl font-bold text-[#34D399] mt-2">
                 {stats.classesEnrolled}
               </p>
             </div>
@@ -123,10 +123,10 @@ export default function StudentOverview() {
           </div>
         </div>
 
-        <div className="bg-slate-900 rounded-xl border border-slate-800 p-6">
+        <div className="bg-slate-900 card-glow rounded-xl p-6">
           <div className="flex items-center justify-between">
             <div>
-              <p className="text-sm font-medium text-gray-400">
+              <p className="text-sm font-medium text-[#94A3B8]">
                 Upcoming Webinars
               </p>
               <p className="text-3xl font-bold text-white mt-2">
@@ -139,10 +139,10 @@ export default function StudentOverview() {
           </div>
         </div>
 
-        <div className="bg-slate-900 rounded-xl border border-slate-800 p-6">
+        <div className="bg-slate-900 card-glow rounded-xl p-6">
           <div className="flex items-center justify-between">
             <div>
-              <p className="text-sm font-medium text-gray-400">
+              <p className="text-sm font-medium text-[#94A3B8]">
                 Assignments Due
               </p>
               <p className="text-3xl font-bold text-white mt-2">
@@ -157,7 +157,7 @@ export default function StudentOverview() {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-        <div className="lg:col-span-2 bg-slate-900 rounded-xl border border-slate-800 p-4 sm:p-6">
+        <div className="lg:col-span-2 bg-slate-900 card-glow rounded-xl p-4 sm:p-6">
           <div className="flex items-center justify-between mb-5">
             <h3 className="text-lg font-semibold text-white flex items-center gap-2">
               <Calendar className="w-5 h-5 text-cyan-400" />
@@ -174,14 +174,14 @@ export default function StudentOverview() {
           {schedule.length === 0 ? (
             <div className="text-center py-10">
               <Calendar className="w-10 h-10 text-gray-600 mx-auto mb-3" />
-              <p className="text-gray-400">No upcoming classes or webinars.</p>
+              <p className="text-[#94A3B8]">No upcoming classes or webinars.</p>
             </div>
           ) : (
             <div className="space-y-3">
               {schedule.map((item) => (
                 <div
                   key={item._id}
-                  className="flex items-center justify-between p-4 bg-slate-800 rounded-xl border border-slate-700/50"
+                  className="flex items-center justify-between p-4 bg-slate-800 card-glow rounded-xl"
                 >
                   <div className="flex items-center gap-3 min-w-0">
                     <div
@@ -201,7 +201,7 @@ export default function StudentOverview() {
                       <p className="font-semibold text-white text-sm truncate">
                         {item.title}
                       </p>
-                      <p className="text-xs text-gray-400">{item.instructor}</p>
+                      <p className="text-xs text-[#94A3B8]">{item.instructor}</p>
                     </div>
                   </div>
 
@@ -210,7 +210,7 @@ export default function StudentOverview() {
                       <p className="text-sm font-medium text-white">
                         {formatScheduleDate(item.date)}
                       </p>
-                      <p className="text-xs text-gray-400 flex items-center gap-1 justify-end">
+                      <p className="text-xs text-[#94A3B8] flex items-center gap-1 justify-end">
                         <Clock className="w-3 h-3" /> {formatTime(item.time)}
                       </p>
                     </div>
@@ -228,7 +228,7 @@ export default function StudentOverview() {
           )}
         </div>
 
-        <div className="bg-slate-900 rounded-xl border border-slate-800 p-6">
+        <div className="bg-slate-900 card-glow rounded-xl p-6">
           <div className="flex items-center justify-between mb-5">
             <h3 className="text-lg font-semibold text-white flex items-center gap-2">
               <Bell className="w-5 h-5 text-cyan-400" />
@@ -236,7 +236,7 @@ export default function StudentOverview() {
             </h3>
             <div className="flex items-center gap-2">
               {announcements.filter((a) => a.isNew).length > 0 && (
-                <span className="px-2 py-0.5 bg-cyan-500/20 text-cyan-400 text-xs font-bold rounded-full">
+                <span className="px-2 py-0.5 bg-[#F59E0B]/20 text-[#F59E0B] text-xs font-bold rounded-full">
                   {announcements.filter((a) => a.isNew).length} new
                 </span>
               )}
@@ -252,7 +252,7 @@ export default function StudentOverview() {
           {announcements.length === 0 ? (
             <div className="text-center py-10">
               <Bell className="w-10 h-10 text-gray-600 mx-auto mb-3" />
-              <p className="text-gray-400">No announcements yet.</p>
+              <p className="text-[#94A3B8]">No announcements yet.</p>
             </div>
           ) : (
             <div className="space-y-3">
@@ -274,7 +274,7 @@ export default function StudentOverview() {
                   </div>
                   
                   {expandedAnnouncement === announcement._id && ( 
-                    <p className="text-gray-400 text-sm mt-2">{announcement.message || announcement.preview}</p> 
+                    <p className="text-[#94A3B8] text-sm mt-2">{announcement.message || announcement.preview}</p> 
                   )} 
                   
                   <p className="text-gray-500 text-xs mt-1"> 

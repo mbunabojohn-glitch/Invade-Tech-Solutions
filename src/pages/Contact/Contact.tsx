@@ -88,7 +88,7 @@ const Contact = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-gray-950 via-gray-900 to-gray-950 text-white">
+    <div className="min-h-screen bg-navy-page text-white">
       {/* Hero Section */}
       <section
         ref={heroRef}
@@ -103,15 +103,15 @@ const Contact = () => {
             alt="Contact Background"
             className="w-full h-full object-cover opacity-40"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-gray-900/80 via-gray-900/70 to-gray-900"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-[#030712]/80 via-[#0B1224]/70 to-[#030712]"></div>
         </div>
 
         {/* Hero Content */}
         <div className="relative z-10 text-center px-4">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-4 bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold heading-gradient mb-4">
             Let's Work Together
           </h1>
-          <p className="text-xl text-gray-300 max-w-2xl mx-auto">
+          <p className="text-xl text-[#94A3B8] max-w-2xl mx-auto">
             Have a project in mind? Get in touch with our team and let's create
             something amazing together.
           </p>
@@ -127,7 +127,7 @@ const Contact = () => {
             : "opacity-0 translate-y-10"
         }`}
       >
-        <div className="py-16 px-4 sm:px-6 lg:px-8">
+        <div className="py-16 md:py-20 px-4 sm:px-6 lg:px-8">
           <div className="max-w-7xl mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               {contactInfo.map((info, index) => {
@@ -135,7 +135,7 @@ const Contact = () => {
                 return (
                   <div
                     key={index}
-                    className="group p-6 rounded-lg bg-gray-800/50 border border-gray-700 hover:border-cyan-500 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/20"
+                    className="group p-6 rounded-lg bg-[#0B1224] card-glow transition-all duration-300"
                     style={{
                       transitionDelay: animated.cards
                         ? `${index * 100}ms`
@@ -149,7 +149,7 @@ const Contact = () => {
                     <p className="text-cyan-400 font-medium mb-1">
                       {info.value}
                     </p>
-                    <p className="text-sm text-gray-400">{info.description}</p>
+                    <p className="text-sm text-[#94A3B8]">{info.description}</p>
                   </div>
                 );
               })}
@@ -159,7 +159,7 @@ const Contact = () => {
       </div>
 
       {/* Contact Form and Map Section */}
-      <div className="py-20 px-4 sm:px-6 lg:px-8">
+      <div className="py-20 md:py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Form Section */}
@@ -171,9 +171,9 @@ const Contact = () => {
                   : "opacity-0 -translate-x-10"
               }`}
             >
-              <div className="bg-gray-800/30 border border-gray-700 rounded-xl p-8">
-                <h2 className="text-3xl font-bold mb-2">Get In Touch</h2>
-                <p className="text-gray-400 mb-8">
+              <div className="bg-[#0B1224] card-glow rounded-xl p-8">
+                <h2 className="text-3xl font-bold heading-gradient mb-2">Get In Touch</h2>
+                <p className="text-[#94A3B8] mb-8">
                   Fill out the form below and we'll get back to you shortly.
                 </p>
 
@@ -201,7 +201,7 @@ const Contact = () => {
             >
               <div className="space-y-6">
                 {/* Map */}
-                <div className="rounded-xl overflow-hidden border border-gray-700 h-96">
+                <div className="rounded-xl overflow-hidden card-glow h-96">
                   <iframe
                     width="100%"
                     height="100%"
@@ -227,12 +227,12 @@ const Contact = () => {
                       />
                       <div>
                         <p className="font-medium">Lagos, Nigeria</p>
-                        <p className="text-sm text-gray-400">
+                        <p className="text-sm text-[#94A3B8]">
                           Our headquarters and main office
                         </p>
                       </div>
                     </div>
-                    <hr className="border-gray-700" />
+                    <hr className="border-[#22d3ee]/15" />
                     <div className="flex items-start space-x-3">
                       <Clock
                         className="text-cyan-500 mt-1 flex-shrink-0"
@@ -240,7 +240,7 @@ const Contact = () => {
                       />
                       <div>
                         <p className="font-medium">Working Hours</p>
-                        <p className="text-sm text-gray-400">
+                        <p className="text-sm text-[#94A3B8]">
                           Monday - Friday: 9AM - 5PM WAT
                         </p>
                       </div>
@@ -260,13 +260,13 @@ const Contact = () => {
           animated.cta ? "opacity-100 scale-100" : "opacity-0 scale-95"
         }`}
       >
-        <div className="py-20 px-4 sm:px-6 lg:px-8">
+        <div className="py-20 md:py-24 px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
             <div className="bg-gradient-to-r from-cyan-500/10 to-blue-500/10 border border-cyan-500/20 rounded-xl p-12">
-              <h2 className="text-4xl font-bold mb-6">
+              <h2 className="text-4xl font-bold heading-gradient mb-6">
                 Ready to Transform Your Business?
               </h2>
-              <p className="text-xl text-gray-300 mb-8">
+              <p className="text-xl text-[#94A3B8] mb-8">
                 Schedule a free consultation with one of our experts today.
               </p>
               <button

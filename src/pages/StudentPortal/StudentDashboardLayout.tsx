@@ -86,7 +86,7 @@ function SidebarContent({
               <p className="text-white text-sm font-semibold truncate">
                 {studentName}
               </p>
-              <p className="text-gray-400 text-xs truncate">{studentEmail}</p>
+              <p className="text-[#94A3B8] text-xs truncate">{studentEmail}</p>
             </div>
           )}
         </div>
@@ -103,7 +103,7 @@ function SidebarContent({
             className={`flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all duration-200 group relative ${
               isActive(path)
                 ? "bg-cyan-500/15 text-cyan-400 border border-cyan-500/20"
-                : "text-gray-400 hover:text-white hover:bg-slate-800 border border-transparent"
+                : "text-[#94A3B8] hover:text-white hover:bg-slate-800 border border-transparent"
             } ${isCollapsed ? "justify-center px-2" : ""}`}
           >
             <Icon
@@ -137,7 +137,7 @@ function SidebarContent({
         <button
           onClick={handleLogout}
           title={isCollapsed ? "Logout" : ""}
-          className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-gray-400 hover:text-red-400 hover:bg-red-500/10 transition-all duration-200 group relative ${
+          className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-[#94A3B8] hover:text-red-400 hover:bg-red-500/10 transition-all duration-200 group relative ${
             isCollapsed ? "justify-center px-2" : ""
           }`}
         >
@@ -183,9 +183,9 @@ export default function StudentDashboardLayout() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-950 flex">
+    <div className="min-h-screen bg-navy-page flex">
       <aside
-        className={`hidden lg:flex flex-col bg-slate-900 border-r border-slate-800 flex-shrink-0 fixed top-0 left-0 h-full z-30 transition-all duration-300 ${
+        className={`hidden lg:flex flex-col bg-[#0B1224] border-r border-slate-800 flex-shrink-0 fixed top-0 left-0 h-full z-30 transition-all duration-300 ${
           isCollapsed ? "w-20" : "w-64"
         }`}
       >
@@ -207,7 +207,7 @@ export default function StudentDashboardLayout() {
             className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm lg:hidden"
             onClick={() => setSidebarOpen(false)}
           />
-          <aside className="fixed top-0 left-0 h-full w-64 bg-slate-900 border-r border-slate-800 z-50 lg:hidden flex flex-col">
+          <aside className="fixed top-0 left-0 h-full w-64 bg-[#0B1224] border-r border-slate-800 z-50 lg:hidden flex flex-col">
             <button
               onClick={() => setSidebarOpen(false)}
               className="absolute top-4 right-4 p-1.5 rounded-lg text-gray-400 hover:text-white hover:bg-slate-800 transition-colors"
@@ -233,7 +233,7 @@ export default function StudentDashboardLayout() {
           isCollapsed ? "lg:ml-20" : "lg:ml-64"
         }`}
       >
-        <header className="lg:hidden flex items-center justify-between px-4 py-3 bg-slate-900 border-b border-slate-800 sticky top-0 z-20">
+        <header className="lg:hidden flex items-center justify-between px-4 py-3 bg-[#0B1224] border-b border-slate-800 sticky top-0 z-20">
           <Link to="/" className="flex items-center gap-2">
             <GraduationCap className="w-5 h-5 text-cyan-400" />
             <span className="text-white font-bold text-sm">Student Portal</span>

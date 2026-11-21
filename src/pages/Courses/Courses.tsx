@@ -34,7 +34,7 @@ const FlipTile = ({ person, index }: { person: TrainedPerson; index: number }) =
       >
         <div className="flip-card-inner">
           {/* Front: photo + name */}
-          <div className="flip-face rounded-2xl border border-gray-800 bg-gray-900">
+          <div className="flip-face rounded-2xl card-glow bg-[#0B1224]">
             <img
               src={person.photo}
               alt={person.name}
@@ -51,21 +51,21 @@ const FlipTile = ({ person, index }: { person: TrainedPerson; index: number }) =
           </div>
 
           {/* Back: career transition details */}
-          <div className="flip-face flip-face-back rounded-2xl border border-cyan-500/30 bg-gray-950 p-6 flex flex-col justify-center gap-3">
+          <div className="flip-face flip-face-back rounded-2xl border border-cyan-500/30 bg-[#030712] p-6 flex flex-col justify-center gap-3">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="text-gray-400 line-through">
+              <span className="text-[#94A3B8] line-through">
                 {capitalise(person.previousRole)}
               </span>
               <ArrowRight className="w-4 h-4 text-cyan-400" />
-              <span className="font-semibold text-white">
+              <span className="font-semibold text-[#34D399]">
                 {capitalise(person.newRole)}
               </span>
             </div>
-            <p className="text-sm text-gray-400">
+            <p className="text-sm text-[#94A3B8]">
               <span className="font-semibold text-cyan-400">Training:</span>{" "}
               {capitalise(person.training)}
             </p>
-            <p className="text-sm text-gray-400">
+            <p className="text-sm text-[#94A3B8]">
               <span className="font-semibold text-cyan-400">Current Role:</span>{" "}
               {capitalise(person.currentRole)}
             </p>
@@ -120,18 +120,18 @@ const Courses = () => {
   const hasCourses = groupedCourses.length > 0;
 
   return (
-    <div className="min-h-screen bg-gray-900">
+    <div className="min-h-screen bg-navy-page">
       {/* Hero with slow, soft animated gradient */}
-      <section className="relative h-[55vh] flex items-center justify-center overflow-hidden bg-gradient-to-br from-gray-900 via-slate-900 to-cyan-950 animate-gradient-slow">
+      <section className="relative h-[55vh] flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#030712] via-[#0B1224] to-cyan-950 animate-gradient-slow">
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 mb-6 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-sm font-medium scroll-animate fade-in">
             <BookOpen className="w-4 h-4" />
             <span>Invade Tech Solutions Training</span>
           </div>
-          <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 scroll-animate fade-in">
+          <h1 className="text-5xl md:text-7xl font-bold heading-gradient mb-6 scroll-animate fade-in">
             Our <span className="text-cyan-400">Courses</span>
           </h1>
-          <p className="text-lg md:text-xl text-gray-300 scroll-animate fade-in">
+          <p className="text-lg md:text-xl text-[#94A3B8] scroll-animate fade-in">
             Practical, career-focused training designed to help you build
             stronger, faster, and more efficient technology skills.
           </p>
@@ -139,13 +139,13 @@ const Courses = () => {
       </section>
 
       {/* Career Flip Wall */}
-      <section className="py-20 bg-gray-950">
+      <section className="py-20 md:py-24 bg-navy-section">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-14 scroll-animate fade-in">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold heading-gradient mb-4">
               Career <span className="text-cyan-500">Flip Wall</span>
             </h2>
-            <p className="text-gray-400 text-lg max-w-3xl mx-auto">
+            <p className="text-[#94A3B8] text-lg max-w-3xl mx-auto">
               Real people who reshaped their careers with Invade Tech Solutions.
               Hover or tap a tile to see where they started and where they are
               now.
@@ -161,13 +161,13 @@ const Courses = () => {
       </section>
 
       {/* Courses grouped by school */}
-      <section className="py-20">
+      <section className="py-20 md:py-24">
         <div className="max-w-7xl mx-auto px-6">
           {isLoading ? null : hasCourses ? (
             <div className="space-y-16">
               {groupedCourses.map(([school, schoolCourses]) => (
                 <div key={school}>
-                  <h2 className="text-2xl md:text-3xl font-bold text-white mb-8 scroll-animate fade-in">
+                  <h2 className="text-2xl md:text-3xl font-bold heading-gradient mb-8 scroll-animate fade-in">
                     <span className="text-cyan-500">{school}</span>
                   </h2>
 
@@ -180,12 +180,12 @@ const Courses = () => {
                       >
                         <Link
                           to={`/courses/${course.slug}`}
-                          className="group flex h-full flex-col rounded-2xl border border-gray-800 bg-gray-900 p-6 transition-all duration-500 hover:-translate-y-1 hover:border-cyan-500/40 hover:bg-gray-800/60 hover:shadow-lg hover:shadow-cyan-500/10"
+                          className="group flex h-full flex-col rounded-2xl card-glow bg-[#0B1224] p-6 transition-all duration-500 hover:-translate-y-1"
                         >
                           <h3 className="text-xl font-bold text-white mb-3 group-hover:text-cyan-400 transition-colors">
                             {course.title}
                           </h3>
-                          <p className="text-gray-400 text-sm leading-relaxed flex-grow">
+                          <p className="text-[#94A3B8] text-sm leading-relaxed flex-grow">
                             {capitalise(course.summary)}
                           </p>
                           <span className="mt-6 inline-flex items-center gap-2 text-cyan-400 font-semibold text-sm">
@@ -204,7 +204,7 @@ const Courses = () => {
               <p className="text-2xl font-semibold text-white mb-2">
                 Courses are coming soon
               </p>
-              <p className="text-gray-400 mb-8">
+              <p className="text-[#94A3B8] mb-8">
                 We are preparing new training programs. Check back shortly.
               </p>
               <button

@@ -143,13 +143,13 @@ const ContactForm = () => {
   };
 
   return (
-    <div className="bg-gray-950 rounded-lg p-8 border border-gray-800 shadow-xl">
+    <div className="bg-[#030712] rounded-lg p-8 card-glow">
       <form onSubmit={handleSubmit} className="space-y-6">
         {/* Name Input */}
         <div>
           <label
             htmlFor="name"
-            className="block text-sm font-medium text-gray-300 mb-2"
+            className="block text-sm font-medium text-[#94A3B8] mb-2"
           >
             Full Name <span className="text-red-500">*</span>
           </label>
@@ -159,8 +159,8 @@ const ContactForm = () => {
             name="name"
             value={formData.name}
             onChange={handleChange}
-            className={`w-full px-4 py-3 bg-gray-900 border ${
-              errors.name ? "border-red-500" : "border-gray-700"
+            className={`w-full px-4 py-3 bg-[#0B1224] border ${
+              errors.name ? "border-red-500" : "border-[#22d3ee]/15"
             } rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 transition-all duration-300`}
             placeholder="John Doe"
             disabled={isPending}
@@ -177,7 +177,7 @@ const ContactForm = () => {
         <div>
           <label
             htmlFor="email"
-            className="block text-sm font-medium text-gray-300 mb-2"
+            className="block text-sm font-medium text-[#94A3B8] mb-2"
           >
             Email Address <span className="text-red-500">*</span>
           </label>
@@ -187,8 +187,8 @@ const ContactForm = () => {
             name="email"
             value={formData.email}
             onChange={handleChange}
-            className={`w-full px-4 py-3 bg-gray-900 border ${
-              errors.email ? "border-red-500" : "border-gray-700"
+            className={`w-full px-4 py-3 bg-[#0B1224] border ${
+              errors.email ? "border-red-500" : "border-[#22d3ee]/15"
             } rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 transition-all duration-300`}
             placeholder="john.doe@example.com"
             disabled={isPending}
@@ -205,7 +205,7 @@ const ContactForm = () => {
         <div>
           <label
             htmlFor="phone"
-            className="block text-sm font-medium text-gray-300 mb-2"
+            className="block text-sm font-medium text-[#94A3B8] mb-2"
           >
             Phone Number
           </label>
@@ -215,8 +215,8 @@ const ContactForm = () => {
             name="phone"
             value={formData.phone}
             onChange={handleChange}
-            className={`w-full px-4 py-3 bg-gray-900 border ${
-              errors.phone ? "border-red-500" : "border-gray-700"
+            className={`w-full px-4 py-3 bg-[#0B1224] border ${
+              errors.phone ? "border-red-500" : "border-[#22d3ee]/15"
             } rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 transition-all duration-300`}
             placeholder="+234 123 456 7890"
             disabled={isPending}
@@ -233,7 +233,7 @@ const ContactForm = () => {
         <div>
           <label
             htmlFor="company"
-            className="block text-sm font-medium text-gray-300 mb-2"
+            className="block text-sm font-medium text-[#94A3B8] mb-2"
           >
             Company Name
           </label>
@@ -243,7 +243,7 @@ const ContactForm = () => {
             name="company"
             value={formData.company}
             onChange={handleChange}
-            className="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 transition-all duration-300"
+            className="w-full px-4 py-3 bg-[#0B1224] border border-[#22d3ee]/15 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 transition-all duration-300"
             placeholder="Your Company"
             disabled={isPending}
           />
@@ -253,7 +253,7 @@ const ContactForm = () => {
         <div>
           <label
             htmlFor="service"
-            className="block text-sm font-medium text-gray-300 mb-2"
+            className="block text-sm font-medium text-[#94A3B8] mb-2"
           >
             Service Interested In
           </label>
@@ -262,7 +262,7 @@ const ContactForm = () => {
             name="service"
             value={formData.service}
             onChange={handleChange}
-            className="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 transition-all duration-300"
+            className="w-full px-4 py-3 bg-[#0B1224] border border-[#22d3ee]/15 rounded-lg text-white focus:outline-none focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 transition-all duration-300"
             disabled={isPending}
           >
             <option value="general">General Inquiry</option>
@@ -283,7 +283,7 @@ const ContactForm = () => {
         <div>
           <label
             htmlFor="message"
-            className="block text-sm font-medium text-gray-300 mb-2"
+            className="block text-sm font-medium text-[#94A3B8] mb-2"
           >
             Message <span className="text-red-500">*</span>
           </label>
@@ -293,8 +293,8 @@ const ContactForm = () => {
             value={formData.message}
             onChange={handleChange}
             rows={5}
-            className={`w-full px-4 py-3 bg-gray-900 border ${
-              errors.message ? "border-red-500" : "border-gray-700"
+            className={`w-full px-4 py-3 bg-[#0B1224] border ${
+              errors.message ? "border-red-500" : "border-[#22d3ee]/15"
             } rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 transition-all duration-300 resize-none`}
             placeholder="Tell us about your project or how we can help..."
             disabled={isPending}
@@ -326,7 +326,7 @@ const ContactForm = () => {
           )}
         </button>
 
-        <p className="text-sm text-gray-400 text-center">
+        <p className="text-sm text-[#94A3B8] text-center">
           We respect your privacy. Your information will never be shared.
         </p>
       </form>

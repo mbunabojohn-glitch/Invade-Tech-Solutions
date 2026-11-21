@@ -38,7 +38,7 @@ const Navbar = () => {
       : location.pathname.startsWith(path);
 
   return (
-    <nav className="bg-gray-950 border-b border-gray-800 sticky top-0 z-50 overflow-x-hidden">
+    <nav className="bg-[#030712] border-b border-[#22d3ee]/15 sticky top-0 z-50 overflow-x-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <Link to="/" className="flex items-center space-x-2">
@@ -60,7 +60,7 @@ const Navbar = () => {
                 className={`transition-colors ${
                   isActive(link.path)
                     ? "text-cyan-500"
-                    : "text-gray-300 hover:text-cyan-500"
+                    : "text-[#94A3B8] hover:text-cyan-500"
                 }`}
               >
                 {link.name}
@@ -70,7 +70,7 @@ const Navbar = () => {
 
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden text-gray-300 hover:text-cyan-500 transition-colors"
+            className="md:hidden text-[#94A3B8] hover:text-cyan-500 transition-colors"
             aria-label="Toggle menu"
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -78,7 +78,7 @@ const Navbar = () => {
         </div>
 
         {isOpen && (
-          <div className="md:hidden py-4 border-t border-gray-800">
+          <div className="md:hidden py-4 border-t border-[#22d3ee]/15">
             <div className="flex flex-col space-y-4">
               {navLinks.map((link) => (
                 <Link
@@ -88,7 +88,7 @@ const Navbar = () => {
                   className={`transition-colors ${
                     isActive(link.path)
                       ? "text-cyan-500"
-                      : "text-gray-300 hover:text-cyan-500"
+                      : "text-[#94A3B8] hover:text-cyan-500"
                   }`}
                 >
                   {link.name}

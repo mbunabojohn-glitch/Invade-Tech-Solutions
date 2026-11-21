@@ -47,7 +47,7 @@ function getWebinarOpenTime(date: string, time: string): Date {
 
 function SkeletonCard() {
   return (
-    <div className="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
+    <div className="bg-slate-900 card-glow rounded-xl p-6 space-y-4">
       <div className="flex items-start gap-4">
         <div className="w-12 h-12 bg-slate-800 rounded-xl animate-pulse"></div>
         <div className="flex-1 space-y-2">
@@ -95,14 +95,14 @@ export function Webinars() {
     return (
       <div className="space-y-6">
         <div>
-          <h2 className="text-2xl font-bold text-white">Webinars</h2>
-          <p className="text-gray-400 mt-1">
+          <h2 className="text-2xl font-bold heading-gradient">Webinars</h2>
+          <p className="text-[#94A3B8] mt-1">
             Upcoming, live, and past webinar sessions.
           </p>
         </div>
         <div className="text-center py-16">
           <p className="text-red-400 mb-2">Failed to load webinars</p>
-          <p className="text-gray-400">
+          <p className="text-[#94A3B8]">
             {(error as Error)?.message || "An unexpected error occurred"}
           </p>
         </div>
@@ -114,13 +114,13 @@ export function Webinars() {
     return (
       <div className="space-y-6">
         <div>
-          <h2 className="text-2xl font-bold text-white">Webinars</h2>
-          <p className="text-gray-400 mt-1">
+          <h2 className="text-2xl font-bold heading-gradient">Webinars</h2>
+          <p className="text-[#94A3B8] mt-1">
             Upcoming, live, and past webinar sessions.
           </p>
         </div>
         <div className="text-center py-16">
-          <p className="text-gray-400">No webinars available yet</p>
+          <p className="text-[#94A3B8]">No webinars available yet</p>
         </div>
       </div>
     );
@@ -129,8 +129,8 @@ export function Webinars() {
   return (
     <div className="space-y-6">
       <div>
-        <h2 className="text-2xl font-bold text-white">Webinars</h2>
-        <p className="text-gray-400 mt-1">
+        <h2 className="text-2xl font-bold heading-gradient">Webinars</h2>
+        <p className="text-[#94A3B8] mt-1">
           Upcoming, live, and past webinar sessions.
         </p>
       </div>
@@ -152,7 +152,7 @@ export function Webinars() {
             return (
             <div
               key={webinar._id || webinar.id}
-              className="bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col gap-4"
+              className="bg-slate-900 card-glow rounded-xl p-6 flex flex-col gap-4"
             >
               <div className="flex items-start justify-between gap-3">
                 <div className="flex items-start gap-4">
@@ -175,7 +175,7 @@ export function Webinars() {
                     <h3 className="font-semibold text-white text-base leading-tight">
                       {webinar.title}
                     </h3>
-                    <p className="text-sm text-gray-400 mt-1">
+                    <p className="text-sm text-[#94A3B8] mt-1">
                       {webinar.host || webinar.instructor}
                     </p>
                   </div>
@@ -189,7 +189,7 @@ export function Webinars() {
                 </span>
               </div>
 
-              <div className="flex flex-wrap gap-3 text-xs text-gray-400">
+              <div className="flex flex-wrap gap-3 text-xs text-[#94A3B8]">
                 <span className="flex items-center gap-1">
                   <Calendar className="w-3.5 h-3.5" />{" "}
                   {new Date(webinar.date).toLocaleDateString()}

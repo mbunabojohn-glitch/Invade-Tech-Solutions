@@ -106,14 +106,14 @@ const Stats = () => {
   };
 
   return (
-    <section className="bg-gray-900 py-20">
+    <section className="bg-navy-section-alt py-20 md:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16 scroll-animate fade-in">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold heading-gradient mb-4">
             Our Track Record
           </h2>
-          <p className="text-xl text-gray-400 max-w-2xl mx-auto">
+          <p className="text-xl text-[#94A3B8] max-w-2xl mx-auto">
             Numbers that speak to our commitment to excellence and client
             satisfaction
           </p>
@@ -124,7 +124,7 @@ const Stats = () => {
           {stats.map((stat) => (
             <div
               key={stat.id}
-              className="bg-gray-950 border border-gray-800 rounded-lg p-8 text-center transform transition-all duration-500 hover:scale-105 hover:border-cyan-500 hover:shadow-lg hover:shadow-cyan-500/20 scroll-animate fade-in"
+              className="bg-[#030712] rounded-lg p-8 text-center transform transition-all duration-500 hover:scale-105 card-glow scroll-animate fade-in"
             >
               <div className="mb-4">
                 <AnimatedCounter
@@ -133,14 +133,14 @@ const Stats = () => {
                   prefix={stat.prefix}
                 />
               </div>
-              <p className="text-gray-300 text-lg font-medium">{stat.label}</p>
+              <p className="text-[#94A3B8] text-lg font-medium">{stat.label}</p>
             </div>
           ))}
         </div>
 
         {/* Bottom CTA */}
         <div className="text-center mt-16 scroll-animate scale-in">
-          <p className="text-gray-400 text-lg mb-6">
+          <p className="text-[#94A3B8] text-lg mb-6">
             Join hundreds of businesses who trust us with their IT
             infrastructure
           </p>

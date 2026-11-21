@@ -27,14 +27,14 @@ interface CourseClass {
 }
 
 const STATUS_STYLE = {
-  active: "bg-green-500/10 text-green-400 border border-green-500/20",
+  active: "bg-[#34D399]/10 text-[#34D399] border border-[#34D399]/20",
   completed: "bg-gray-500/10 text-gray-400 border border-gray-500/20",
   upcoming: "bg-blue-500/10 text-blue-400 border border-blue-500/20",
 };
 
 function SkeletonCard() {
   return (
-    <div className="bg-slate-900 rounded-xl border border-slate-800 p-6 flex flex-col gap-4">
+    <div className="bg-slate-900 card-glow rounded-xl p-6 flex flex-col gap-4">
       <div className="flex items-start justify-between gap-3">
         <div className="space-y-2">
           <div className="h-5 bg-slate-800 rounded w-48 animate-pulse"></div>
@@ -57,7 +57,7 @@ function EmptyState() {
     <div className="flex flex-col items-center justify-center py-16 text-center">
       <BookOpen className="w-16 h-16 text-slate-700 mb-4" />
       <h3 className="text-lg font-semibold text-white mb-2">You are not enrolled in any classes yet</h3>
-      <p className="text-gray-400">Browse available courses to get started</p>
+      <p className="text-[#94A3B8]">Browse available courses to get started</p>
     </div>
   );
 }
@@ -71,7 +71,7 @@ function ErrorState({ message }: { message: string }) {
         </svg>
       </div>
       <h3 className="text-lg font-semibold text-white mb-2">Failed to load classes</h3>
-      <p className="text-gray-400">{message}</p>
+      <p className="text-[#94A3B8]">{message}</p>
     </div>
   );
 }
@@ -86,8 +86,8 @@ export function MyClasses() {
     return (
       <div className="space-y-6">
         <div>
-          <h2 className="text-2xl font-bold text-white">My Classes</h2>
-          <p className="text-gray-400 mt-1">
+          <h2 className="text-2xl font-bold heading-gradient">My Classes</h2>
+          <p className="text-[#94A3B8] mt-1">
             Your enrolled courses and progress.
           </p>
         </div>
@@ -103,8 +103,8 @@ export function MyClasses() {
     return (
       <div className="space-y-6">
         <div>
-          <h2 className="text-2xl font-bold text-white">My Classes</h2>
-          <p className="text-gray-400 mt-1">
+          <h2 className="text-2xl font-bold heading-gradient">My Classes</h2>
+          <p className="text-[#94A3B8] mt-1">
             Your enrolled courses and progress.
           </p>
         </div>
@@ -117,8 +117,8 @@ export function MyClasses() {
     return (
       <div className="space-y-6">
         <div>
-          <h2 className="text-2xl font-bold text-white">My Classes</h2>
-          <p className="text-gray-400 mt-1">
+          <h2 className="text-2xl font-bold heading-gradient">My Classes</h2>
+          <p className="text-[#94A3B8] mt-1">
             Your enrolled courses and progress.
           </p>
         </div>
@@ -130,8 +130,8 @@ export function MyClasses() {
   return (
     <div className="space-y-6">
       <div>
-        <h2 className="text-2xl font-bold text-white">My Classes</h2>
-        <p className="text-gray-400 mt-1">
+        <h2 className="text-2xl font-bold heading-gradient">My Classes</h2>
+        <p className="text-[#94A3B8] mt-1">
           Your enrolled courses and progress.
         </p>
       </div>
@@ -140,14 +140,14 @@ export function MyClasses() {
         {classes.map((cls: CourseClass) => (
           <div
             key={cls._id || cls.id}
-            className="bg-slate-900 rounded-xl border border-slate-800 p-6 flex flex-col gap-4"
+            className="bg-slate-900 card-glow rounded-xl p-6 flex flex-col gap-4"
           >
             <div className="flex items-start justify-between gap-3">
               <div>
                 <h3 className="font-bold text-white text-base leading-tight">
                   {cls.title} {cls.batch && <span className="text-cyan-400">- {cls.batch}</span>}
                 </h3>
-                <p className="text-sm text-gray-400 mt-0.5">
+                <p className="text-sm text-[#94A3B8] mt-0.5">
                   {cls.instructorName || cls.instructor}
                 </p>
               </div>
@@ -159,12 +159,12 @@ export function MyClasses() {
             </div>
 
             <div className="space-y-2">
-              <div className="flex flex-wrap gap-2 text-xs text-gray-400">
+              <div className="flex flex-wrap gap-2 text-xs text-[#94A3B8]">
                 <span className="flex items-center gap-1">
                   <Calendar className="w-3.5 h-3.5" /> {cls.scheduleDays || "Days TBA"} • {cls.scheduleTime || cls.schedule || "Time TBA"}
                 </span>
               </div>
-              <div className="flex flex-wrap gap-2 text-xs text-gray-400">
+              <div className="flex flex-wrap gap-2 text-xs text-[#94A3B8]">
                 <span className="flex items-center gap-1">
                   <Calendar className="w-3.5 h-3.5" /> {new Date(cls.startDate).toLocaleDateString()} - {new Date(cls.endDate).toLocaleDateString()}
                 </span>
@@ -172,8 +172,8 @@ export function MyClasses() {
                   <Clock className="w-3.5 h-3.5" /> {cls.duration}
                 </span>
               </div>
-              <div className="flex flex-wrap gap-2 text-xs text-gray-400">
-                <span className="flex items-center gap-1">
+              <div className="flex flex-wrap gap-2 text-xs text-[#94A3B8]">
+                <span className="flex items-center gap-1 text-[#34D399]">
                   <Users className="w-3.5 h-3.5" /> {cls.enrolledStudents || cls.enrolled || 0} enrolled
                 </span>
               </div>
